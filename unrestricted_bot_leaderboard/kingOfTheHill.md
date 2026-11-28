@@ -15,7 +15,7 @@ Rank|Bot|Rating
 #13|@tbhOnBot|2379
 #14|@Coolman2021|2378
 #15|@chessbot2880|2373
-#16|@MEGA-NOOB-BOT|2368
+#16|@MEGA-NOOB-BOT|2364
 #17|@Karpov_bot|2359
 #18|@ElPeonElectrico|2351
 #19|@TheMatrix2025|2346
@@ -46,12 +46,12 @@ Rank|Bot|Rating
 #44|@Worst-ai|2227
 #45|@Magnus-BOT|2224
 #46|@SkyBlaster|2220
-#47|@c-t-r-l|2213
+#47|@c-t-r-l|2212
 #48|@Bot1nokk|2210
-#49|@DarkOnBot|2196
-#50|@PowerOnBot|2195
-#51|@UnDisstoppableBot|2193
-#52|@McDonalds1955|2191
+#49|@DarkOnBot|2195
+#50|@McDonalds1955|2195
+#51|@PowerOnBot|2195
+#52|@UnDisstoppableBot|2193
 #53|@Amrobotone|2184
 #54|@eNErGyOFbEiNGbOT|2166
 #55|@HuxZero|2163
@@ -63,7 +63,7 @@ Rank|Bot|Rating
 #61|@beastie1|2130
 #62|@CherryFish_Bot|2124
 #63|@pistol-play|2121
-#64|@MDBOT|2117
+#64|@MDBOT|2118
 #65|@firstrobot|2114
 #66|@calico1|2112
 #67|@NormalBulletBot|2109
@@ -77,7 +77,7 @@ Rank|Bot|Rating
 #75|@ibep|2078
 #76|@Xerus_1|2076
 #77|@newengine2022|2071
-#78|@SuperGame5|2069
+#78|@SuperGame5|2071
 #79|@vrnts_colinbot|2068
 #80|@KingfishX|2066
 #81|@OSaurus|2051
@@ -111,7 +111,7 @@ Rank|Bot|Rating
 #109|@azdad|1936
 #110|@varient-chess-bot1|1936
 #111|@HyperLitikBOT|1930
-#112|@chess_set_manager|1912
+#112|@chess_set_manager|1915
 #113|@DrSmartBugs|1904
 #114|@QiOui|1896
 #115|@Variantenkoning|1892
@@ -165,8 +165,8 @@ Rank|Bot|Rating
 #163|@SCP079|1660
 #164|@BattleBornThe2nd|1627
 #165|@chessemkabot|1625
-#166|@CoderDen732|1621
-#167|@JongsungKim|1618
+#166|@JongsungKim|1622
+#167|@CoderDen732|1621
 #168|@Ramses-Chess|1608
 #169|@Breeze-Hot|1606
 #170|@Just-a-random-bot|1604
@@ -212,7 +212,7 @@ Rank|Bot|Rating
 #210|@VedanthS-Bot|1353
 #211|@allvariants|1348
 #212|@BinaryBrain|1341
-#213|@BubbleBot2|1324
+#213|@BubbleBot2|1318
 #214|@hashcake1|1318
 #215|@THEANDROIDBOT|1317
 #216|@Challengeme2anything|1307

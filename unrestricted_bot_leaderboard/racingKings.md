@@ -71,7 +71,7 @@ Rank|Bot|Rating
 #69|@Bot1nokk|2251
 #70|@relevantproblem|2251
 #71|@SF_Bot1nok|2251
-#72|@MEGA-NOOB-BOT|2247
+#72|@MEGA-NOOB-BOT|2246
 #73|@GodelEscherBot|2244
 #74|@abdcebot|2233
 #75|@ReturnYou|2230
@@ -79,7 +79,7 @@ Rank|Bot|Rating
 #77|@ResoluteBot|2225
 #78|@XXIstCentury|2225
 #79|@Resolved-Bot|2223
-#80|@DarkOnBot|2217
+#80|@DarkOnBot|2218
 #81|@HerokuHasnotplay|2215
 #82|@RacingKingsBot_1|2214
 #83|@Zer0_Tw0|2210
@@ -93,10 +93,10 @@ Rank|Bot|Rating
 #91|@OlympusCz|2200
 #92|@Trainspotter|2200
 #93|@is_BOSS|2199
-#94|@c-t-r-l|2196
+#94|@c-t-r-l|2198
 #95|@SuperGame5|2196
 #96|@RaspFish|2195
-#97|@MDBOT|2192
+#97|@MDBOT|2194
 #98|@Hyper-Stockfish|2189
 #99|@Lili-ai|2186
 #100|@Johnsun|2181
@@ -115,9 +115,9 @@ Rank|Bot|Rating
 #113|@PetersTestBot|2081
 #114|@CloudBOT|2073
 #115|@beastie1|2064
-#116|@chess_set_manager|2050
-#117|@JustDontFlagMe|2048
-#118|@calico1|2047
+#116|@JustDontFlagMe|2048
+#117|@calico1|2047
+#118|@chess_set_manager|2047
 #119|@Stockfish-MEDIUM|2043
 #120|@ThEvArIaNtSnOrMaLbOt|2043
 #121|@Crepusculum|2036

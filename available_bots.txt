@@ -288,6 +288,7 @@ axwchessbot
 ayodia
 ayrostpon
 azally
+azchess-1
 azdad
 azur_pr
 azusayumi
@@ -876,6 +877,7 @@ chesssenseengine
 chesstango_bot
 chesster-rubenstein
 chesstigerpro
+chesstitanspro
 chesstoj
 chesstransformerbot
 chesstver
@@ -4345,5 +4347,12 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-chesstitanspro
-azchess-1
+slava20267
+humanbotrook
+graphene-64
+rookchessbot
+stockfish19-bot888
+bobettetheengine
+kale_engine
+tallikebotv2
+tandavbot
