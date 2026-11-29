@@ -11,8 +11,7 @@ Rank|Bot|Rating
 #9|@MDBOT|2118
 #10|@colinbot|1942
 #11|@chess_set_manager|1915
-#12|@BattleBornThe2nd|1627
-#13|@puisne|1572
-#14|@BubbleBot2|1318
-#15|@DavidsGuterBot|1240
-#16|@pawnrobot|1102
+#12|@puisne|1572
+#13|@BubbleBot2|1318
+#14|@DavidsGuterBot|1240
+#15|@pawnrobot|1102

@@ -9,8 +9,8 @@ Rank|Bot|Rating
 #7|@abdcebot|2356
 #8|@is_BOSS|2351
 #9|@DarkOnBot|2317
-#10|@MDBOT|2298
-#11|@colinbot|2243
+#10|@MDBOT|2292
+#11|@colinbot|2252
 #12|@chess_set_manager|2012
 #13|@puisne|1501
 #14|@BubbleBot2|1338

@@ -16,7 +16,7 @@ Rank|Bot|Rating
 #14|@SF_Bot1nok|2587
 #15|@ttBOT|2584
 #16|@compchess2|2579
-#17|@MDBOT|2516
+#17|@MDBOT|2526
 #18|@Leetomic|2506
 #19|@Lili-ai|2498
 #20|@McDonalds1955|2497

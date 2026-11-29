@@ -12,5 +12,4 @@ Rank|Bot|Rating
 #10|@colinbot|2180
 #11|@chess_set_manager|2047
 #12|@StockfishLowDepth|1979
-#13|@BattleBornThe2nd|1432
-#14|@BubbleBot2|1142
+#13|@BubbleBot2|1142

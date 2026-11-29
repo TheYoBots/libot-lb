@@ -5,7 +5,7 @@ Rank|Bot|Rating
 #3|@bot1e|2622
 #4|@Bot1nokk|2620
 #5|@SF_Bot1nok|2587
-#6|@MDBOT|2516
+#6|@MDBOT|2526
 #7|@McDonalds1955|2497
 #8|@c-t-r-l|2488
 #9|@DarkOnBot|2380

@@ -468,6 +468,7 @@ bobby_fischer_bot
 bobby_fishcer_bot
 bobby_pcolla
 boberchessbot
+bobettetheengine
 bobursattarov
 bogobot
 bogopi
@@ -1604,6 +1605,7 @@ grandmaplays
 grandmasterrandom
 grandq_ai
 grapechessengine
+graphene-64
 gravitystorm
 gravy1
 great_bot_7
@@ -1752,6 +1754,7 @@ humaia-strong
 human_bot22
 humanbot_1
 humanbot_lv1929
+humanbotrook
 humanian
 humanoid_1800
 humanoid_2200
@@ -1977,6 +1980,7 @@ kablosuz_beyin
 kahunabot
 kakabot
 kalabot
+kale_engine
 kamikazefighter
 kapablanca_balls
 kaqperzz
@@ -3234,6 +3238,7 @@ romanticbot2
 romobot
 ronaldduckbot
 ronideniz
+rookchessbot
 rookiemaia
 rookierobot
 rookrusty
@@ -3465,6 +3470,7 @@ skzapbot
 sl_tech-bot
 slate-engine
 slav-tech
+slava20267
 sldeadshot22
 sleepish
 sleepmindengine
@@ -3598,6 +3604,7 @@ stockfish12_johan
 stockfish13-nnue
 stockfish161pro
 stockfish16_2023
+stockfish19-bot888
 stockfish1node
 stockfish2021
 stockfish224
@@ -3745,7 +3752,9 @@ takticprochess
 talbotbot
 taleelavshumans
 tallikebot
+tallikebotv2
 talosbot
+tandavbot
 tapobot
 tappobot
 taske-eman
@@ -4347,12 +4356,7 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-slava20267
-humanbotrook
-graphene-64
-rookchessbot
-stockfish19-bot888
-bobettetheengine
-kale_engine
-tallikebotv2
-tandavbot
+mrbeaubeauthebot
+humandial1000
+mrkibibyte
+vyrchess

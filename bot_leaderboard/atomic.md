@@ -4,9 +4,9 @@ Rank|Bot|Rating
 #2|@MEGA-NOOB-BOT|2334
 #3|@Belzedarian|2301
 #4|@McDonalds1955|2267
-#5|@MDBOT|2258
+#5|@MDBOT|2255
 #6|@ToromBot|2235
-#7|@c-t-r-l|2228
+#7|@c-t-r-l|2233
 #8|@DarkOnBot|2196
 #9|@SuperGame5|2193
 #10|@abdcebot|2169
@@ -15,7 +15,7 @@ Rank|Bot|Rating
 #13|@bot1e|2153
 #14|@colinbot|2100
 #15|@chess_set_manager|1923
-#16|@JongsungKim|1621
+#16|@JongsungKim|1607
 #17|@To299d|1483
 #18|@StockfishLowDepth|1360
 #19|@Bottios|1311

@@ -15,8 +15,8 @@ Rank|Bot|Rating
 #13|@is_BOSS|2480
 #14|@anti-bot|2318
 #15|@JongsungKim|2168
-#16|@NilatacBot|2139
-#17|@Bottios|2041
-#18|@CatNail|2020
+#16|@NilatacBot|2140
+#17|@CatNail|2051
+#18|@Bottios|2041
 #19|@pawnrobot|1485
 #20|@BubbleBot2|1267
