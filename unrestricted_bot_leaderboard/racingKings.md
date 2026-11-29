@@ -71,7 +71,7 @@ Rank|Bot|Rating
 #69|@Bot1nokk|2251
 #70|@relevantproblem|2251
 #71|@SF_Bot1nok|2251
-#72|@MEGA-NOOB-BOT|2246
+#72|@MEGA-NOOB-BOT|2250
 #73|@GodelEscherBot|2244
 #74|@abdcebot|2233
 #75|@ReturnYou|2230
@@ -84,7 +84,7 @@ Rank|Bot|Rating
 #82|@RacingKingsBot_1|2214
 #83|@Zer0_Tw0|2210
 #84|@FairyTailRegimeBot|2206
-#85|@McDonalds1955|2202
+#85|@McDonalds1955|2203
 #86|@AIAlphaAI|2200
 #87|@Berserk12-X|2200
 #88|@CherryFish_Bot|2200
@@ -94,11 +94,11 @@ Rank|Bot|Rating
 #92|@Trainspotter|2200
 #93|@is_BOSS|2199
 #94|@c-t-r-l|2198
-#95|@SuperGame5|2196
-#96|@RaspFish|2195
-#97|@MDBOT|2194
-#98|@Hyper-Stockfish|2189
-#99|@Lili-ai|2186
+#95|@MDBOT|2197
+#96|@SuperGame5|2196
+#97|@Hyper-Stockfish|2189
+#98|@Lili-ai|2189
+#99|@RaspFish|2185
 #100|@Johnsun|2181
 #101|@colinbot|2180
 #102|@HuxZero|2176
@@ -250,9 +250,9 @@ Rank|Bot|Rating
 #248|@XiDM|1181
 #249|@Hrant_Petrosyan_BOT|1152
 #250|@reaper1bot|1144
-#251|@BubbleBot2|1142
-#252|@BetaOneBot|1141
-#253|@GuineaBot2|1141
+#251|@BetaOneBot|1141
+#252|@GuineaBot2|1141
+#253|@BubbleBot2|1139
 #254|@RegisterPythonSpeed|1118
 #255|@BogoBot|1074
 #256|@MateCheckCapture|1011

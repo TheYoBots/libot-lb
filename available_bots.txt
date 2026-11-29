@@ -1755,6 +1755,7 @@ human_bot22
 humanbot_1
 humanbot_lv1929
 humanbotrook
+humandial1000
 humanian
 humanoid_1800
 humanoid_2200
@@ -2594,6 +2595,7 @@ mr_chess_berserk
 mr_cook
 mr_ro-bot
 mr_sandbar
+mrbeaubeauthebot
 mrbothacker
 mrburnto4kill
 mrcalvabot
@@ -2601,6 +2603,7 @@ mrchessmanager
 mrchessthebot
 mrcoachbot
 mrdeepseekgpt
+mrkibibyte
 mrking74_btw
 mrmolotov
 mroh_raspi
@@ -4144,6 +4147,7 @@ vrnts_colinbot
 vvrr
 vvv0rtex_bot
 vynnik
+vyrchess
 vyvrael-chess
 w1z4rd_b0t
 w_a_l_d_e_m_a_r
@@ -4356,7 +4360,12 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-mrbeaubeauthebot
-humandial1000
-mrkibibyte
-vyrchess
+moorwen
+grandmasters_1
+saturn-moon
+tobyalterego
+enyo_v1
+gk1969-2005bot
+sftv3_mcts
+vanguardfr
+vektr64
