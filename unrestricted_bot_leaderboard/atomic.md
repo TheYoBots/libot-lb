@@ -83,8 +83,8 @@ Rank|Bot|Rating
 #81|@storng766555|2214
 #82|@TorBot|2214
 #83|@Grand-bot|2212
-#84|@DarkOnBot|2210
-#85|@Bot_AOOP11|2209
+#84|@Bot_AOOP11|2209
+#85|@DarkOnBot|2205
 #86|@Kingzbot|2205
 #87|@newengine2022|2204
 #88|@HedwigChess1|2200
@@ -113,7 +113,7 @@ Rank|Bot|Rating
 #111|@The_dragon_bot|2160
 #112|@Bot1nokk|2159
 #113|@MagicverseBOT|2157
-#114|@RaspFish|2157
+#114|@RaspFish|2154
 #115|@bot1e|2153
 #116|@jasans_bot|2153
 #117|@JEDDYCOCO12345|2153
@@ -353,7 +353,7 @@ Rank|Bot|Rating
 #351|@DrunkenMasterEngine|1385
 #352|@anonymous5612|1384
 #353|@dragoodle|1372
-#354|@StockfishLowDepth|1360
+#354|@StockfishLowDepth|1362
 #355|@SLvov-bot|1359
 #356|@BattleBornThe1st|1353
 #357|@ChessBotHere|1351

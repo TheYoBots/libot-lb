@@ -1,6 +1,6 @@
 Rank|Bot|Rating
 ---|---|---
-#1|@RaspFish|2772
+#1|@RaspFish|2782
 #2|@abdcebot|2746
 #3|@bot1e|2622
 #4|@Bot1nokk|2620
@@ -9,7 +9,7 @@ Rank|Bot|Rating
 #7|@MDBOT|2502
 #8|@Lili-ai|2501
 #9|@c-t-r-l|2499
-#10|@DarkOnBot|2373
+#10|@DarkOnBot|2361
 #11|@chess_set_manager|2222
 #12|@MEGA-NOOB-BOT|2155
 #13|@is_BOSS|2111

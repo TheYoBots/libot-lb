@@ -1305,6 +1305,7 @@ enginuous
 enjoyably3303
 enoizisop
 entebot
+enyo_v1
 enyo_v2
 enyobot
 epiano_bot
@@ -1551,6 +1552,7 @@ gilk260
 gilliamwongbot
 giphy_logo
 giuliaai
+gk1969-2005bot
 gkr_b0t
 gladius_bot
 glorbo_evermorrow
@@ -1603,6 +1605,7 @@ grand_mefbartu-bot
 grandchessbot
 grandmaplays
 grandmasterrandom
+grandmasters_1
 grandq_ai
 grapechessengine
 graphene-64
@@ -2576,6 +2579,7 @@ montypythonflying
 moonfish_bot
 moonstone31
 moooose
+moorwen
 morabandbot
 morphbot
 mostactive
@@ -3336,6 +3340,7 @@ sashachessengine
 satranc-efendisi
 satranc_kazansin_bot
 satrancbazyt
+saturn-moon
 saturnbot
 satyakeswara_bot
 sau1001
@@ -3391,6 +3396,7 @@ sf_nnue2
 sfbot1
 sfishchess2021
 sflite1
+sftv3_mcts
 shadicbot
 shaheris
 shahmatbot
@@ -3925,6 +3931,7 @@ tmfish
 tnt_crecerbot
 to299d
 tobegen
+tobyalterego
 togaii
 tokenstealer
 toluene1140
@@ -4074,6 +4081,7 @@ vala-bot
 valhalla-bot
 valiantbot
 vamos_caballeros
+vanguardfr
 vanguardopen
 vanibot
 vanilla_v2
@@ -4091,6 +4099,7 @@ vaxim2000
 vcap_bot
 vedanths-bot
 veer-omega-bot
+vektr64
 veloct_base
 velvet-engine
 venujasbt_2008
@@ -4360,12 +4369,6 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-moorwen
-grandmasters_1
-saturn-moon
-tobyalterego
-enyo_v1
-gk1969-2005bot
-sftv3_mcts
-vanguardfr
-vektr64
+kagisane
+muonbot
+parmenidesengine

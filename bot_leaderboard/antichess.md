@@ -9,14 +9,14 @@ Rank|Bot|Rating
 #7|@McDonalds1955|2759
 #8|@c-t-r-l|2737
 #9|@MDBOT|2698
-#10|@DarkOnBot|2627
+#10|@DarkOnBot|2638
 #11|@colinbot|2557
 #12|@MEGA-NOOB-BOT|2484
 #13|@SuperGame5|2482
 #14|@is_BOSS|2480
 #15|@anti-bot|2318
-#16|@NilatacBot|2178
+#16|@NilatacBot|2195
 #17|@JongsungKim|2158
-#18|@CatNail|2112
+#18|@CatNail|2043
 #19|@Bottios|2037
 #20|@pawnrobot|1530

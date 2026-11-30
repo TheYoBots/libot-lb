@@ -7,7 +7,7 @@ Rank|Bot|Rating
 #5|@RaspFish|2217
 #6|@McDonalds1955|2199
 #7|@colinbot|2196
-#8|@DarkOnBot|2167
+#8|@DarkOnBot|2175
 #9|@Lili-ai|2156
 #10|@abdcebot|2132
 #11|@SF_Bot1nok|2102

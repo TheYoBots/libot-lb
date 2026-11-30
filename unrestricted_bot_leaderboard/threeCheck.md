@@ -63,9 +63,9 @@ Rank|Bot|Rating
 #61|@colinbot|2196
 #62|@DeepFriedFish|2185
 #63|@virus_exe-bot|2180
-#64|@ReallyCrazyBOT|2172
-#65|@ReturnYou|2169
-#66|@DarkOnBot|2167
+#64|@DarkOnBot|2175
+#65|@ReallyCrazyBOT|2172
+#66|@ReturnYou|2169
 #67|@SuperGame5|2159
 #68|@Lili-ai|2156
 #69|@CheckmateX1|2150

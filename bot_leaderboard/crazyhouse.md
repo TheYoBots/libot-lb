@@ -1,13 +1,13 @@
 Rank|Bot|Rating
 ---|---|---
 #1|@MEGA-NOOB-BOT|2458
-#2|@Bot1nokk|2422
-#3|@RaspFish|2413
+#2|@RaspFish|2430
+#3|@Bot1nokk|2422
 #4|@SF_Bot1nok|2408
 #5|@c-t-r-l|2393
 #6|@McDonalds1955|2365
 #7|@is_BOSS|2351
-#8|@DarkOnBot|2317
+#8|@DarkOnBot|2335
 #9|@MDBOT|2313
 #10|@colinbot|2252
 #11|@chess_set_manager|2006
