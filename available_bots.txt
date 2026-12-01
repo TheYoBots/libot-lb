@@ -1981,6 +1981,7 @@ k_love_i
 k_shi_bot
 kaaaaiiiww
 kablosuz_beyin
+kagisane
 kahunabot
 kakabot
 kalabot
@@ -2622,6 +2623,7 @@ multichessmcts
 multimodal-int
 munfish
 munzurbot2
+muonbot
 muralwingsbot
 musashi-thebot
 mustafayilmazbot
@@ -2891,6 +2893,7 @@ panda_engine
 pangubot
 panic-fish
 papemaru_c_chess
+parmenidesengine
 parrotfish1
 parrottropik
 parth_dhage_2
@@ -4369,6 +4372,9 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-kagisane
-muonbot
-parmenidesengine
+superdalix
+ojdaw
+murbitgambit
+ojdaw1
+veloct-v8
+sahss_3001
