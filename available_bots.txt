@@ -2625,6 +2625,7 @@ munfish
 munzurbot2
 muonbot
 muralwingsbot
+murbitgambit
 musashi-thebot
 mustafayilmazbot
 mustaley
@@ -2811,6 +2812,8 @@ official_bot
 ofish
 ofish-fast
 ohnibot
+ojdaw
+ojdaw1
 ok12435
 ok_zabu
 olifish
@@ -3310,6 +3313,7 @@ sacrificialsage
 safal027_bot
 safila
 safrad-3
+sahss_3001
 sai_srihith
 saintengine
 saisrankarthik_7
@@ -3716,6 +3720,7 @@ superbot090
 superbot2000
 superchessbot2222
 superchessenginev1
+superdalix
 superedgar
 supergame5
 superjerobot
@@ -4103,6 +4108,7 @@ vcap_bot
 vedanths-bot
 veer-omega-bot
 vektr64
+veloct-v8
 veloct_base
 velvet-engine
 venujasbt_2008
@@ -4372,9 +4378,12 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-superdalix
-ojdaw
-murbitgambit
-ojdaw1
-veloct-v8
-sahss_3001
+jjchess_bot
+fantomchik007
+oddsfuture
+bot_ember
+ca4e
+clever-girl2
+hyperdalix
+kiwibirdie
+stocknafishpa
