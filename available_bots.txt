@@ -531,6 +531,7 @@ bot_awsome_stockfish
 bot_bot_bot_robot
 bot_dechess
 bot_elvisthecat
+bot_ember
 bot_for_help
 bot_hara
 bot_licorne
@@ -679,6 +680,7 @@ c-t-r-l
 c0br4_bot
 c0kval
 c0llision
+ca4e
 cabolince
 cactus_bot
 cactusengine
@@ -919,6 +921,7 @@ clementyne1
 cleobot
 cleoengine
 clessy-bot
+clever-girl2
 clj-bot
 clockworkengine
 clompdev
@@ -1368,6 +1371,7 @@ falconengine
 fancybear_xs
 fantacticeman
 fantasticbot
+fantomchik007
 faruk_yvuz47
 fast_chess_king
 fastandfurious10
@@ -1783,6 +1787,7 @@ hynobiuschess
 hyper-stockfish
 hyper_chess4679
 hyperchessbot1
+hyperdalix
 hyperlitikbot
 hyperopic
 hyperphoenix21
@@ -1928,6 +1933,7 @@ jgrizzbt-bot
 jibbby
 jimmy_inc3710
 jinko-chan
+jjchess_bot
 jjugle
 jkcheeserchess
 jkiddingbot
@@ -2051,6 +2057,7 @@ kissol-chess
 kittenengine
 kittenfish
 kittyenginev5
+kiwibirdie
 kiwibot
 kiyengine
 kizburb
@@ -2806,6 +2813,7 @@ oceanicgigalord
 oceanicomegalord
 ochobot
 octarine-bot
+oddsfuture
 odinbot
 odonata-bot
 official_bot
@@ -3653,6 +3661,7 @@ stockfishv19
 stockgam
 stockhalim
 stockmac
+stocknafishpa
 stockpapagei
 stocksergio
 stocksquidv2
@@ -4378,12 +4387,15 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-jjchess_bot
-fantomchik007
-oddsfuture
-bot_ember
-ca4e
-clever-girl2
-hyperdalix
-kiwibirdie
-stocknafishpa
+zhugeliangbot
+ponderbot
+hydrabot3141
+autodidaxis
+twitchplayschess67
+snappingturtlebot
+goofyhuman
+reflexbert
+typhoonbot
+lochinbot
+mikec666
+kestrelengine
