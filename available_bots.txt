@@ -274,6 +274,7 @@ attackking_bot
 atwell-chess-bot
 aureliuszero
 austerlitzengine
+autodidaxis
 autokillerzero
 automachess
 ava-chess-engine
@@ -1587,6 +1588,7 @@ goodpjwhybrid
 goodpjwnnue
 goodpjwpst
 goofygooberbot104
+goofyhuman
 goopis
 gopandafish
 gorinko_fun_bot
@@ -1779,6 +1781,7 @@ huy-stockfish
 hwh2008
 hx2tooorch
 hybot
+hydrabot3141
 hydrachessbot
 hydray
 hydrochessle
@@ -2021,6 +2024,7 @@ kerchbot
 keremcura15r
 kern-0
 kestrelchess
+kestrelengine
 kestrelstrike
 kevbot_sf
 kevbot_v2
@@ -2298,6 +2302,7 @@ llianc_bot
 llmate
 lndlgo
 lobsterbot
+lochinbot
 loev07
 loevbot
 logic_lancer
@@ -2532,6 +2537,7 @@ midnightbot
 midnyght
 miffkedbot
 mihansolo
+mikec666
 mikhailtal_ai
 mikhailtal_jp
 milanbot
@@ -3018,6 +3024,7 @@ polochon-bot
 polvo_engine
 polybot
 pomeranian_bot
+ponderbot
 pontiengine
 ponytail_engine
 popularmoves-bot
@@ -3195,6 +3202,7 @@ redlight_07
 redpandabot
 redsquirrelbot
 redtail-zero
+reflexbert
 refutemygambit
 reggieokevin
 reggz
@@ -3526,6 +3534,7 @@ smotherfishbot3
 smotherfishbot4
 snaky-bot
 snapleelaeasy
+snappingturtlebot
 sneakybot21
 sobrietybot
 soccerbot
@@ -4040,10 +4049,12 @@ turritopsisdohrnii0
 turtlebot
 tutorialbotelmejor
 tuxbot9000
+twitchplayschess67
 tworty2005
 twosillypandas
 twovariantbot
 twoweektwoslow
+typhoonbot
 tyrannix
 tyrcho-bot
 uber_waltigent
@@ -4371,6 +4382,7 @@ zeynep001
 zfishbot
 zgroupbot
 zhangirkhanbot
+zhugeliangbot
 ziansnake
 zimbabwean_chessbot
 zion-bot
@@ -4387,15 +4399,7 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-zhugeliangbot
-ponderbot
-hydrabot3141
-autodidaxis
-twitchplayschess67
-snappingturtlebot
-goofyhuman
-reflexbert
-typhoonbot
-lochinbot
-mikec666
-kestrelengine
+hedgine
+chessmaxxing_bot
+frostwolf-r
+wizfishv1
