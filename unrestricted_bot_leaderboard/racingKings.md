@@ -72,7 +72,7 @@ Rank|Bot|Rating
 #70|@relevantproblem|2251
 #71|@SF_Bot1nok|2251
 #72|@GodelEscherBot|2244
-#73|@ReturnYou|2238
+#73|@ReturnYou|2236
 #74|@abdcebot|2233
 #75|@bot1e|2229
 #76|@ResoluteBot|2225
@@ -80,11 +80,11 @@ Rank|Bot|Rating
 #78|@Resolved-Bot|2223
 #79|@MEGA-NOOB-BOT|2216
 #80|@HerokuHasnotplay|2215
-#81|@Zer0_Tw0|2210
-#82|@DarkOnBot|2209
+#81|@DarkOnBot|2210
+#82|@Zer0_Tw0|2210
 #83|@c-t-r-l|2206
 #84|@FairyTailRegimeBot|2206
-#85|@McDonalds1955|2203
+#85|@McDonalds1955|2202
 #86|@AIAlphaAI|2200
 #87|@Berserk12-X|2200
 #88|@CherryFish_Bot|2200
@@ -95,10 +95,10 @@ Rank|Bot|Rating
 #93|@Trainspotter|2200
 #94|@MDBOT|2197
 #95|@SuperGame5|2196
-#96|@RacingKingsBot_1|2194
+#96|@RacingKingsBot_1|2195
 #97|@Lili-ai|2193
 #98|@Hyper-Stockfish|2189
-#99|@RaspFish|2188
+#99|@RaspFish|2186
 #100|@colinbot|2181
 #101|@Johnsun|2181
 #102|@HuxZero|2176

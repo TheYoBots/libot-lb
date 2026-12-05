@@ -867,6 +867,7 @@ chessly-bot
 chessmaster6k
 chessmasterbot5
 chessmasterofin2012
+chessmaxxing_bot
 chessmind_bot
 chessmindbot
 chessmindbots
@@ -1479,6 +1480,7 @@ fritz_16
 frogskittens_thebot
 frost_fire
 frostbringer
+frostwolf-r
 frozenightengine
 frozenrook
 fruity23
@@ -1697,6 +1699,7 @@ heavennear
 heckerbot
 heckno2021
 hedgehog_bot
+hedgine
 hedwigchess1
 hefeisanyou
 helena-engine
@@ -4252,6 +4255,7 @@ wispbyte1
 withgmstudy
 wittenbergadmin
 wizard_bot
+wizfishv1
 wmatt
 wmwmmmwmwmmmwmwmwmmw
 wojtmic-bot
@@ -4399,7 +4403,5 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-hedgine
-chessmaxxing_bot
-frostwolf-r
-wizfishv1
+sharptools
+gatechesstest19xkl0
