@@ -21,7 +21,7 @@ Rank|Bot|Rating
 #19|@H-Zero|2650
 #20|@ChamberiAjedrez|2647
 #21|@pawnocchio_bot|2623
-#22|@Cloudia-Chess|2609
+#22|@Cloudia-Chess|2611
 #23|@maia3-79m_2400|2591
 #24|@LeelaZero-UK|2585
 #25|@CheckmateX1|2556
@@ -344,10 +344,10 @@ Rank|Bot|Rating
 #342|@BushyCamper|1590
 #343|@Chess_Bot-Child|1584
 #344|@FASTCHESSBOT|1584
-#345|@puisne|1583
-#346|@Boom_Bot|1582
-#347|@Wahoo_Bot|1575
-#348|@Genetic_Chess_Bot|1571
+#345|@Boom_Bot|1582
+#346|@Wahoo_Bot|1575
+#347|@Genetic_Chess_Bot|1571
+#348|@puisne|1570
 #349|@knight_BOT|1566
 #350|@likeawizard-bot|1565
 #351|@RegisterPythonSpeed|1553

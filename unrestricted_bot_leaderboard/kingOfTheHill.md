@@ -12,10 +12,10 @@ Rank|Bot|Rating
 #10|@Peaceful4Life|2390
 #11|@Corvus-1|2386
 #12|@FireFishBOT|2385
-#13|@MEGA-NOOB-BOT|2379
-#14|@tbhOnBot|2379
-#15|@Coolman2021|2378
-#16|@chessbot2880|2373
+#13|@tbhOnBot|2379
+#14|@Coolman2021|2378
+#15|@chessbot2880|2373
+#16|@MEGA-NOOB-BOT|2360
 #17|@Karpov_bot|2359
 #18|@ElPeonElectrico|2351
 #19|@TheMatrix2025|2346
@@ -33,8 +33,8 @@ Rank|Bot|Rating
 #31|@HIWIN1234|2274
 #32|@LoseisnotAvailablehe|2274
 #33|@Bobby_Fischer_BOT|2267
-#34|@lord-bot|2258
-#35|@RaspFish|2256
+#34|@RaspFish|2259
+#35|@lord-bot|2258
 #36|@CheckmateX1|2251
 #37|@bot1e|2246
 #38|@ReturnYou|2244
@@ -50,8 +50,8 @@ Rank|Bot|Rating
 #48|@Lili-ai|2210
 #49|@PowerOnBot|2195
 #50|@UnDisstoppableBot|2193
-#51|@DarkOnBot|2188
-#52|@McDonalds1955|2188
+#51|@McDonalds1955|2189
+#52|@DarkOnBot|2188
 #53|@Amrobotone|2184
 #54|@eNErGyOFbEiNGbOT|2166
 #55|@HuxZero|2163
@@ -59,9 +59,9 @@ Rank|Bot|Rating
 #57|@RockingSuperstars|2146
 #58|@AI69|2143
 #59|@Team_bot_08512|2143
-#60|@RobotTigerSlav|2136
-#61|@beastie1|2130
-#62|@MDBOT|2130
+#60|@MDBOT|2137
+#61|@RobotTigerSlav|2136
+#62|@beastie1|2130
 #63|@CherryFish_Bot|2124
 #64|@pistol-play|2121
 #65|@firstrobot|2114
@@ -111,7 +111,7 @@ Rank|Bot|Rating
 #109|@azdad|1936
 #110|@varient-chess-bot1|1936
 #111|@HyperLitikBOT|1930
-#112|@chess_set_manager|1914
+#112|@chess_set_manager|1925
 #113|@DrSmartBugs|1904
 #114|@StockfishLowDepth|1902
 #115|@QiOui|1896
@@ -238,7 +238,7 @@ Rank|Bot|Rating
 #236|@TrashBot|1168
 #237|@shakboy9824453231op|1152
 #238|@GuineaBot3|1121
-#239|@pawnrobot|1101
+#239|@pawnrobot|1110
 #240|@DespacitoBot|1094
 #241|@ZokBot|1076
 #242|@Happy_One|1074

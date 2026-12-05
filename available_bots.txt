@@ -1521,6 +1521,7 @@ gapple_classical
 garamdharam
 garbobot
 garntbot
+gatechesstest19xkl0
 gbcb
 gbot113
 gc1bot
@@ -3441,6 +3442,7 @@ sharkbotfish
 sharpdubot
 sharprustic
 sharpsundae
+sharptools
 shashchess2020
 shashchess_msp
 shashchessbot
@@ -4403,5 +4405,14 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-sharptools
-gatechesstest19xkl0
+steveparker
+capitolbot
+bstaf2
+rapidplayero
+nacrom_7
+trident-bot
+lucena_973
+darkdayonip
+claude_bot-1
+enyo_main
+varunswaika-engine
