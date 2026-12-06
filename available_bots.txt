@@ -1300,6 +1300,7 @@ emptikweak
 emreisci13
 emrysbot
 encrustant
+enderdrag132_bot
 endogenetic-bot
 endokingsspade
 endspiel-engine
@@ -4416,4 +4417,11 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-enderdrag132_bot
+i_am_human_trust
+zasdl
+chessneuralnetwork
+talonengine
+aethon-aec4
+e418imateapot
+cowabunga-bot
+xtremeeas
