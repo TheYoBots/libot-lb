@@ -249,10 +249,10 @@ Rank|Bot|Rating
 #247|@hashcake1|1183
 #248|@XiDM|1181
 #249|@Hrant_Petrosyan_BOT|1152
-#250|@reaper1bot|1144
-#251|@BetaOneBot|1141
-#252|@GuineaBot2|1141
-#253|@BubbleBot2|1131
+#250|@BubbleBot2|1148
+#251|@reaper1bot|1144
+#252|@BetaOneBot|1141
+#253|@GuineaBot2|1141
 #254|@RegisterPythonSpeed|1118
 #255|@BogoBot|1074
 #256|@MateCheckCapture|1011

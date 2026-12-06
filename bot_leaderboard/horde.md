@@ -1,9 +1,9 @@
 Rank|Bot|Rating
 ---|---|---
 #1|@RaspFish|2748
-#2|@c-t-r-l|2504
-#3|@McDonalds1955|2501
-#4|@MDBOT|2482
+#2|@c-t-r-l|2516
+#3|@McDonalds1955|2493
+#4|@MDBOT|2477
 #5|@Lili-ai|2454
 #6|@DarkOnBot|2377
 #7|@colinbot|2318

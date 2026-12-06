@@ -66,8 +66,8 @@ Rank|Bot|Rating
 #64|@AtomicVsEngineBot|2268
 #65|@xiang-qi|2268
 #66|@CocopikachuBOT|2265
-#67|@McDonalds1955|2263
-#68|@ReturnYou|2263
+#67|@ReturnYou|2263
+#68|@McDonalds1955|2262
 #69|@chesshyperbot|2260
 #70|@SCP079|2259
 #71|@Johnsun|2257
@@ -86,7 +86,7 @@ Rank|Bot|Rating
 #84|@Bot_AOOP11|2209
 #85|@Kingzbot|2205
 #86|@newengine2022|2204
-#87|@MDBOT|2202
+#87|@MDBOT|2203
 #88|@HedwigChess1|2200
 #89|@Hyper-Stockfish|2198
 #90|@SleepyCPU|2196
@@ -278,8 +278,8 @@ Rank|Bot|Rating
 #276|@malpamat|1626
 #277|@Hrant_Petrosyan_BOT|1624
 #278|@MistakeBOT|1620
-#279|@Bobby_Fishcer_Bot|1615
-#280|@JongsungKim|1615
+#279|@JongsungKim|1619
+#280|@Bobby_Fishcer_Bot|1615
 #281|@Stockfish-MEDIUM|1614
 #282|@NoTallkOnlyGames|1610
 #283|@ahmet-botahmet|1607
@@ -369,11 +369,11 @@ Rank|Bot|Rating
 #367|@DobbyBot|1334
 #368|@The_A_and_D_Club|1332
 #369|@NOTBOTFORSURE|1327
-#370|@Groot123456|1321
-#371|@TheSystem_Bot|1318
-#372|@PROBROMAN|1317
-#373|@MarkusPVPBot|1313
-#374|@Bottios|1307
+#370|@Bottios|1324
+#371|@Groot123456|1321
+#372|@TheSystem_Bot|1318
+#373|@PROBROMAN|1317
+#374|@MarkusPVPBot|1313
 #375|@Atomicbot1|1294
 #376|@DavidsGuterBot|1287
 #377|@XXXTryandTryXXX|1280
@@ -399,7 +399,7 @@ Rank|Bot|Rating
 #397|@clrsrc_lc0|1168
 #398|@Jaymombot|1166
 #399|@SipsonsamsonBOT|1161
-#400|@pawnrobot|1151
+#400|@pawnrobot|1140
 #401|@escarbo|1138
 #402|@Happy_One|1138
 #403|@genesis1bot|1135

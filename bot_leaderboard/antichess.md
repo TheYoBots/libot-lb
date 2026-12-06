@@ -2,7 +2,7 @@ Rank|Bot|Rating
 ---|---|---
 #1|@ToromBot|2955
 #2|@RaspFish|2811
-#3|@McDonalds1955|2728
+#3|@McDonalds1955|2727
 #4|@c-t-r-l|2718
 #5|@MDBOT|2696
 #6|@DarkOnBot|2618
@@ -13,8 +13,9 @@ Rank|Bot|Rating
 #11|@MEGA-NOOB-BOT|2480
 #12|@anti-bot|2316
 #13|@JongsungKim|2181
-#14|@NilatacBot|2143
-#15|@CatNail|2128
-#16|@Bottios|2036
-#17|@pawnrobot|1557
-#18|@BubbleBot2|1280
+#14|@NilatacBot|2153
+#15|@CatNail|2127
+#16|@OpeningsBot|2070
+#17|@Bottios|2034
+#18|@pawnrobot|1557
+#19|@BubbleBot2|1280

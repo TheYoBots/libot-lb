@@ -654,6 +654,7 @@ bryan_12345
 brybrybot
 bsergey11-bot
 bstaf
+bstaf2
 bstba
 bubblebot2
 budgetsnorkel
@@ -707,6 +708,7 @@ camel_bot
 canary_colinbot
 cannotcheckmateme
 capabot
+capitolbot
 caprastar
 caps-bot
 capturebot
@@ -917,6 +919,7 @@ cizme
 classic_bot-v2
 classical-leela
 claude_bot
+claude_bot-1
 claudyengine
 clawde
 clementyne1
@@ -1078,6 +1081,7 @@ dark_cloud_bot
 dark_evil_bot
 darkb0t
 darkchessai
+darkdayonip
 darkelectronbot
 darknode
 darkonbot
@@ -1310,6 +1314,7 @@ enginuous
 enjoyably3303
 enoizisop
 entebot
+enyo_main
 enyo_v1
 enyo_v2
 enyobot
@@ -2334,6 +2339,7 @@ lowkeybot
 lozza-bot
 ltchessbot
 lucasma8795
+lucena_973
 lucia_ai
 lucientupin_bot
 lucifercat
@@ -2670,6 +2676,7 @@ mysteriousgold
 mysticbot
 mzero_dev
 na_vinci
+nacrom_7
 nagasakihero
 nagranis
 naive_chess
@@ -3169,6 +3176,7 @@ raphbot
 rapid_worldchamp
 rapidbotai
 rapidchessbot
+rapidplayero
 rascal1
 raspberryisfishy
 raspfish
@@ -3617,6 +3625,7 @@ steldensstardustrs
 stellarbot
 stepbot_chess
 sternenhimmel10
+steveparker
 sticklebackbot
 sticklebacknnbot
 stickshark99
@@ -4004,6 +4013,7 @@ trgbot
 tribblechessengine
 tribechessengine
 trickysparbot
+trident-bot
 trikala_bot
 trinculobot
 trinketreal
@@ -4127,6 +4137,7 @@ variantsontop
 variantstop
 varianttourneysbot
 varient-chess-bot1
+varunswaika-engine
 vatsal_1123_bot
 vaxim2000
 vcap_bot
@@ -4405,14 +4416,4 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-steveparker
-capitolbot
-bstaf2
-rapidplayero
-nacrom_7
-trident-bot
-lucena_973
-darkdayonip
-claude_bot-1
-enyo_main
-varunswaika-engine
+enderdrag132_bot

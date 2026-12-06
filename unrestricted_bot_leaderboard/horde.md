@@ -16,11 +16,11 @@ Rank|Bot|Rating
 #14|@SF_Bot1nok|2587
 #15|@ttBOT|2584
 #16|@compchess2|2579
-#17|@Leetomic|2506
-#18|@c-t-r-l|2504
-#19|@McDonalds1955|2501
+#17|@c-t-r-l|2516
+#18|@Leetomic|2506
+#19|@McDonalds1955|2493
 #20|@ReturnYou|2493
-#21|@MDBOT|2482
+#21|@MDBOT|2477
 #22|@FayEFish|2470
 #23|@Lili-ai|2454
 #24|@Kingzbot|2449

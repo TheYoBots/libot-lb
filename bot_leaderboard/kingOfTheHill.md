@@ -4,11 +4,11 @@ Rank|Bot|Rating
 #2|@MEGA-NOOB-BOT|2360
 #3|@is_BOSS|2295
 #4|@RaspFish|2259
-#5|@c-t-r-l|2223
+#5|@c-t-r-l|2214
 #6|@Lili-ai|2210
-#7|@McDonalds1955|2189
-#8|@DarkOnBot|2188
-#9|@MDBOT|2137
+#7|@DarkOnBot|2188
+#8|@McDonalds1955|2188
+#9|@MDBOT|2144
 #10|@colinbot|1937
 #11|@chess_set_manager|1925
 #12|@OpeningsBot|1845
