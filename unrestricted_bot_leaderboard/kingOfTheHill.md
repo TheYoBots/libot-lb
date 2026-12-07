@@ -16,8 +16,8 @@ Rank|Bot|Rating
 #14|@Coolman2021|2378
 #15|@chessbot2880|2373
 #16|@Karpov_bot|2359
-#17|@MEGA-NOOB-BOT|2359
-#18|@ElPeonElectrico|2351
+#17|@ElPeonElectrico|2351
+#18|@MEGA-NOOB-BOT|2348
 #19|@TheMatrix2025|2346
 #20|@AndromedaSX1|2344
 #21|@BattleBornThe5th|2323
@@ -45,13 +45,13 @@ Rank|Bot|Rating
 #43|@Worst-ai|2227
 #44|@Magnus-BOT|2224
 #45|@SkyBlaster|2220
-#46|@c-t-r-l|2212
+#46|@c-t-r-l|2215
 #47|@Bot1nokk|2210
 #48|@Lili-ai|2210
 #49|@PowerOnBot|2195
 #50|@UnDisstoppableBot|2193
-#51|@Amrobotone|2184
-#52|@McDonalds1955|2183
+#51|@McDonalds1955|2191
+#52|@Amrobotone|2184
 #53|@DarkOnBot|2180
 #54|@eNErGyOFbEiNGbOT|2166
 #55|@HuxZero|2163
@@ -61,7 +61,7 @@ Rank|Bot|Rating
 #59|@Team_bot_08512|2143
 #60|@RobotTigerSlav|2136
 #61|@beastie1|2130
-#62|@MDBOT|2129
+#62|@MDBOT|2128
 #63|@CherryFish_Bot|2124
 #64|@pistol-play|2121
 #65|@firstrobot|2114

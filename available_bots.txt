@@ -36,6 +36,7 @@ aerialsbot
 aeternusmaster
 aetherbot
 aethertal_bot
+aethon-aec4
 africaata
 agamed2007
 agentc313
@@ -874,6 +875,7 @@ chessmind_bot
 chessmindbot
 chessmindbots
 chessmode-go
+chessneuralnetwork
 chessnoobcomp
 chessopenerbot
 chessosity
@@ -993,6 +995,7 @@ cosettebot
 cosmic64
 cosmicebony
 courageouscheckmate7
+cowabunga-bot
 cowboy_time
 cozbot
 cppchess_enginev1
@@ -1224,6 +1227,7 @@ dymdyryryryrym
 dynamite3000
 e-chess_other_teams
 e-teron-27s
+e418imateapot
 eagleeye2021
 earn-4serpendity
 earthybot
@@ -1811,6 +1815,7 @@ i3_1115g4
 i3_5005u
 i7_stockfish
 i_-alphazero-_i
+i_am_human_trust
 ia_horus
 iambotlol
 iamdadda96
@@ -3803,6 +3808,7 @@ talbotbot
 taleelavshumans
 tallikebot
 tallikebotv2
+talonengine
 talosbot
 tandavbot
 tapobot
@@ -4313,6 +4319,7 @@ xmas_dragon
 xmetropolanxbanner
 xmtcore
 xproxprogamerx
+xtremeeas
 xx_team_depredador_x
 xxgodxx
 xxistcentury
@@ -4379,6 +4386,7 @@ zamuchess
 zanak-bot
 zanebot
 zas_en_toda_la_boca
+zasdl
 ze_rook
 zeekat
 zeno-bot
@@ -4417,11 +4425,6 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-i_am_human_trust
-zasdl
-chessneuralnetwork
-talonengine
-aethon-aec4
-e418imateapot
-cowabunga-bot
-xtremeeas
+botman987654321
+scorpionchessbot
+sselvakumaran-bot

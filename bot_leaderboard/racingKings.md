@@ -11,5 +11,5 @@ Rank|Bot|Rating
 #9|@RaspFish|2187
 #10|@colinbot|2181
 #11|@chess_set_manager|2024
-#12|@OpeningsBot|1608
+#12|@OpeningsBot|1601
 #13|@BubbleBot2|1161
