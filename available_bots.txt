@@ -581,6 +581,7 @@ botkill-v18x
 botkinghunter
 botkingteam33
 botlarson
+botman987654321
 botmertens
 botmgmg
 botmikhailtal
@@ -3396,6 +3397,7 @@ schachprog
 schnecken_bot
 schneizel2
 scipio-bot
+scorpionchessbot
 scottbot_maia1100
 scp-1875bot
 scp079
@@ -3614,6 +3616,7 @@ ssech_bot
 sseh-c
 ssehcilx
 ssehcrevolc
+sselvakumaran-bot
 st6090
 stalebot
 stallion_eas
@@ -4425,6 +4428,6 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-botman987654321
-scorpionchessbot
-sselvakumaran-bot
+stonechessgo
+pelanca_v2
+esperimental
