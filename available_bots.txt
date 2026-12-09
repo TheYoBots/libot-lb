@@ -1340,6 +1340,7 @@ escacsgba_1
 escarbo
 esk18-bot
 esperengine
+esperimental
 estmilebot
 etabetaita
 eternal-spring
@@ -2957,6 +2958,7 @@ peach-bot
 peach-chess-bot
 peachfruit
 pelanca
+pelanca_v2
 pengyibot
 pennywise__it
 pensivepuffer
@@ -3700,6 +3702,7 @@ stocksquidv2
 stockweak
 stockwishbot
 stokcfishbot
+stonechessgo
 stonefish123
 stonefishengine
 stonks_fish
@@ -4428,6 +4431,9 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-stonechessgo
-pelanca_v2
-esperimental
+lenniebriscoebot
+rustynnue-bot
+pcma1_0_0
+arkchessbot
+gofficient
+fjord443
