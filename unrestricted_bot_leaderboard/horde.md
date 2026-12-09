@@ -8,7 +8,7 @@ Rank|Bot|Rating
 #6|@ToromBot|2748
 #7|@abdcebot|2746
 #8|@Magicianrobot|2741
-#9|@RaspFish|2739
+#9|@RaspFish|2736
 #10|@FireFishBOT|2726
 #11|@PepsiForAll|2699
 #12|@bot1e|2622
@@ -25,7 +25,7 @@ Rank|Bot|Rating
 #23|@McDonalds1955|2447
 #24|@BattleBornThe5th|2437
 #25|@rascal1|2432
-#26|@MDBOT|2426
+#26|@MDBOT|2429
 #27|@HIWIN1234|2412
 #28|@EmptikVariantsBot|2402
 #29|@BOT_Stockfish13|2383
@@ -56,7 +56,7 @@ Rank|Bot|Rating
 #54|@GoblinAjedrezAI|2185
 #55|@is_BOSS|2183
 #56|@RockingSuperstars|2183
-#57|@MEGA-NOOB-BOT|2174
+#57|@MEGA-NOOB-BOT|2171
 #58|@Trumpfor2O2O|2162
 #59|@varient-chess-bot1|2156
 #60|@ResoluteBot|2155
@@ -109,8 +109,8 @@ Rank|Bot|Rating
 #107|@B0T5_RU13|1852
 #108|@Lili-Variants|1846
 #109|@nickl1bot|1844
-#110|@To299d|1827
-#111|@JemBok|1826
+#110|@JemBok|1826
+#111|@To299d|1825
 #112|@StockfishLowDepth|1817
 #113|@clementyne1|1813
 #114|@Breeze-Hot|1809

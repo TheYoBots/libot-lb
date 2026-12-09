@@ -228,6 +228,7 @@ argentino_10
 argentino_50
 ariadne-bot
 ariav8
+arkchessbot
 arkheliachess
 arkiplayschess
 armageddon-fish
@@ -1444,6 +1445,7 @@ fishstockwr
 fisk_bot
 fissureengine
 fivejoyouspandas
+fjord443
 fjui2
 flagfish
 flamerare
@@ -1588,6 +1590,7 @@ god_teto
 godelescherbot
 godofchess1239
 goethebot
+gofficient
 gokubot
 gold_engine
 golden_swod
@@ -2265,6 +2268,7 @@ leightfrengine
 lelaaz
 lemonjuice10
 lemuffinbot
+lenniebriscoebot
 lenschess-com
 lentuschess
 lenya228_bot
@@ -2949,6 +2953,7 @@ pawnocchio_bot
 pawnopenings
 pawnrobot
 pawny_bot
+pcma1_0_0
 pdfprizebot
 pdp8-chekmo
 pdp8-clash
@@ -3333,6 +3338,7 @@ rust-in-pieces-nnue
 rust_lang_chess
 rustbot
 rustbot2003
+rustynnue-bot
 rustypigeon
 rustyrival
 rustyrookchessbot
@@ -4431,9 +4437,5 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-lenniebriscoebot
-rustynnue-bot
-pcma1_0_0
-arkchessbot
-gofficient
-fjord443
+cbonckord
+fattorini-bot

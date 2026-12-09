@@ -1,6 +1,6 @@
 Rank|Bot|Rating
 ---|---|---
-#1|@MEGA-NOOB-BOT|2218
+#1|@MEGA-NOOB-BOT|2219
 #2|@DarkOnBot|2210
 #3|@MDBOT|2210
 #4|@McDonalds1955|2209
@@ -12,5 +12,5 @@ Rank|Bot|Rating
 #10|@colinbot|2155
 #11|@chess_set_manager|2013
 #12|@StockfishLowDepth|1938
-#13|@OpeningsBot|1589
+#13|@OpeningsBot|1593
 #14|@BubbleBot2|1161

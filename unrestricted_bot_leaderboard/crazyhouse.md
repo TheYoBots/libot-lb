@@ -33,7 +33,7 @@ Rank|Bot|Rating
 #31|@Fairy-Stockfish|2464
 #32|@Leelabotmaster|2458
 #33|@TheMatrix2029|2458
-#34|@MEGA-NOOB-BOT|2452
+#34|@MEGA-NOOB-BOT|2447
 #35|@abhisun_bot|2444
 #36|@Kingzbot|2440
 #37|@pistol-play|2437
@@ -64,7 +64,7 @@ Rank|Bot|Rating
 #62|@calico1|2331
 #63|@DarkOnBot|2330
 #64|@lord-bot|2329
-#65|@MDBOT|2311
+#65|@MDBOT|2316
 #66|@catalanbotI|2307
 #67|@SuperGame5|2307
 #68|@Yemmi-Yemmi|2305

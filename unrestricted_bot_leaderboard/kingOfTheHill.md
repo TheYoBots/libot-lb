@@ -15,7 +15,7 @@ Rank|Bot|Rating
 #13|@Coolman2021|2378
 #14|@KizVariant|2378
 #15|@chessbot2880|2373
-#16|@MEGA-NOOB-BOT|2367
+#16|@MEGA-NOOB-BOT|2368
 #17|@Karpov_bot|2359
 #18|@ElPeonElectrico|2351
 #19|@TheMatrix2025|2346
@@ -34,7 +34,7 @@ Rank|Bot|Rating
 #32|@LoseisnotAvailablehe|2274
 #33|@Bobby_Fischer_BOT|2267
 #34|@lord-bot|2258
-#35|@RaspFish|2252
+#35|@RaspFish|2255
 #36|@CheckmateX1|2251
 #37|@bot1e|2246
 #38|@ReturnYou|2244
@@ -51,7 +51,7 @@ Rank|Bot|Rating
 #49|@PowerOnBot|2195
 #50|@UnDisstoppableBot|2193
 #51|@Amrobotone|2184
-#52|@McDonalds1955|2184
+#52|@McDonalds1955|2180
 #53|@DarkOnBot|2175
 #54|@eNErGyOFbEiNGbOT|2166
 #55|@HuxZero|2163
@@ -62,8 +62,8 @@ Rank|Bot|Rating
 #60|@RobotTigerSlav|2136
 #61|@beastie1|2130
 #62|@CherryFish_Bot|2124
-#63|@pistol-play|2121
-#64|@MDBOT|2120
+#63|@MDBOT|2121
+#64|@pistol-play|2121
 #65|@firstrobot|2114
 #66|@calico1|2112
 #67|@NormalBulletBot|2109

@@ -36,8 +36,8 @@ Rank|Bot|Rating
 #34|@LudwigBOT|2304
 #35|@FayEFish|2300
 #36|@lord-bot|2300
-#37|@Worst-ai|2296
-#38|@MEGA-NOOB-BOT|2292
+#37|@MEGA-NOOB-BOT|2297
+#38|@Worst-ai|2296
 #39|@KingfishX|2285
 #40|@The-Fastest-Bot|2277
 #41|@CocopikachuBOT|2274
@@ -49,7 +49,7 @@ Rank|Bot|Rating
 #47|@rascal1|2260
 #48|@YoBot_v2|2257
 #49|@ToromBot|2250
-#50|@McDonalds1955|2236
+#50|@McDonalds1955|2237
 #51|@OlympusCz|2231
 #52|@beastie1|2215
 #53|@Vinh_VariantsBot|2215
@@ -58,10 +58,10 @@ Rank|Bot|Rating
 #56|@calico1|2207
 #57|@xiang-qi|2207
 #58|@ReturnYou|2203
-#59|@c-t-r-l|2200
+#59|@c-t-r-l|2201
 #60|@YellowFlash_v2|2200
-#61|@RaspFish|2196
-#62|@SuperGame5|2193
+#61|@SuperGame5|2193
+#62|@RaspFish|2191
 #63|@DeepFriedFish|2185
 #64|@virus_exe-bot|2180
 #65|@ReallyCrazyBOT|2172
@@ -125,8 +125,8 @@ Rank|Bot|Rating
 #123|@PowerOnBot|1894
 #124|@CloudBOT|1892
 #125|@BetaZ|1889
-#126|@OpeningsBot|1866
-#127|@MagicHacker123|1865
+#126|@MagicHacker123|1865
+#127|@OpeningsBot|1864
 #128|@Johnsun|1863
 #129|@nickl1bot|1858
 #130|@SriLankaChess|1854
