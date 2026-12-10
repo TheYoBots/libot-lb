@@ -735,6 +735,7 @@ catninjabot
 catriever
 cattonpm
 cbnguyen_bot
+cbonckord
 cbot801
 cc35bot
 cci-0
@@ -1399,6 +1400,7 @@ fateh_seferli_4d-63
 fathzer-jchess
 fatihmertbot
 fatmoon
+fattorini-bot
 fayefish
 fbot
 fchess-bot
@@ -4437,5 +4439,8 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-cbonckord
-fattorini-bot
+kleobot87
+coach_uci
+peebird
+brilliannt
+oxigem

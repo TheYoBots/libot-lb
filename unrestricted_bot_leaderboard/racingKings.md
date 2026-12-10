@@ -41,8 +41,8 @@ Rank|Bot|Rating
 #39|@The-Fastest-Bot|2402
 #40|@lightspeed_bot|2396
 #41|@thibot|2393
-#42|@Jussicas|2373
-#43|@ToromBot|2370
+#42|@ToromBot|2381
+#43|@Jussicas|2373
 #44|@TheMatrix2025|2368
 #45|@Lili-Variants|2357
 #46|@Viet_BOT|2344
@@ -80,11 +80,11 @@ Rank|Bot|Rating
 #78|@Resolved-Bot|2223
 #79|@MEGA-NOOB-BOT|2219
 #80|@HerokuHasnotplay|2215
-#81|@MrCoachBot|2213
+#81|@MrCoachBot|2215
 #82|@DarkOnBot|2210
-#83|@MDBOT|2210
+#83|@McDonalds1955|2210
 #84|@Zer0_Tw0|2210
-#85|@McDonalds1955|2209
+#85|@MDBOT|2209
 #86|@c-t-r-l|2206
 #87|@FairyTailRegimeBot|2206
 #88|@AIAlphaAI|2200
@@ -104,7 +104,7 @@ Rank|Bot|Rating
 #102|@HuxZero|2176
 #103|@AnUtterlyKarBot|2174
 #104|@RockingSuperstars|2164
-#105|@colinbot|2155
+#105|@colinbot|2158
 #106|@knight_128|2144
 #107|@Kizburb|2126
 #108|@mc-king-098|2124
@@ -122,7 +122,7 @@ Rank|Bot|Rating
 #120|@ThEvArIaNtSnOrMaLbOt|2043
 #121|@Crepusculum|2036
 #122|@EstmileBot|2018
-#123|@chess_set_manager|2013
+#123|@chess_set_manager|2008
 #124|@OSaurus|2001
 #125|@Less_of_a_threat|1979
 #126|@BGSBot|1969
