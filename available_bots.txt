@@ -646,6 +646,7 @@ bretemabot
 brettcomputer
 bright_vega
 brightbot
+brilliannt
 bristol_amogus
 britbot
 briton
@@ -952,6 +953,7 @@ clubinfosc21
 clueless-bot
 cmndr
 cnn_bot
+coach_uci
 cobrachessbot
 cockycrab
 coconochao_bot
@@ -2094,6 +2096,7 @@ klak_engine
 klaradestroyer-ab
 kleeweelia
 kleinertiger2
+kleobot87
 knight-to-c-sharp
 knight_128
 knight_bot
@@ -2914,6 +2917,7 @@ overfitted
 overhead_bot
 owenbot
 oxide-eg
+oxigem
 oxybullet
 oxydanbot
 oxygenospro
@@ -2964,6 +2968,7 @@ peacemaker-0_0
 peach-bot
 peach-chess-bot
 peachfruit
+peebird
 pelanca
 pelanca_v2
 pengyibot
@@ -4439,8 +4444,15 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-kleobot87
-coach_uci
-peebird
-brilliannt
-oxigem
+cl4ddy
+lantern_version01
+rilke1999
+barbabrancabot
+siromnius
+learnfish
+wrenqwen
+mahixbot
+spiderbotchess
+imacg3-400mhz
+buddyone-v4
+espercat
