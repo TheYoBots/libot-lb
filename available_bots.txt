@@ -325,6 +325,7 @@ bamsensbadchessbot
 bananaaaaaaaaa_test
 banerot
 bao-chessvn
+barbabrancabot
 barbotte
 barkoz-tempo
 barryallen14
@@ -661,6 +662,7 @@ bstaf
 bstaf2
 bstba
 bubblebot2
+buddyone-v4
 budgetsnorkel
 buffer_overflow
 bufffishnet
@@ -922,6 +924,7 @@ ciberchessai
 cimille
 cinder-bot
 cizme
+cl4ddy
 classic_bot-v2
 classical-leela
 claude_bot
@@ -1343,6 +1346,7 @@ esc_bot
 escacsgba_1
 escarbo
 esk18-bot
+espercat
 esperengine
 esperimental
 estmilebot
@@ -1857,6 +1861,7 @@ ilk_turk_bot
 illuminachessengine
 ilovecatgirl
 ilya0510karimvagapov
+imacg3-400mhz
 imitation-net
 imitator2000
 immortaldwirz
@@ -2165,6 +2170,7 @@ lambergar
 lamprook
 lancelbot
 lantern_bot
+lantern_version01
 lapischesszero
 laquaisha
 larpfish
@@ -2193,6 +2199,7 @@ lc0v24
 lczer0
 ldzcj671
 leamoreau
+learnfish
 learning32
 learningchess6_bot
 learningsequence
@@ -2416,6 +2423,7 @@ magnuscarlsenthebot
 magnusexp
 magnusglad_bot
 mahijith_pro
+mahixbot
 maia-lc0
 maia1
 maia2200_10n
@@ -3263,6 +3271,7 @@ rezdarservan
 ribfish-bot
 richmondonbot
 rigorousmoron
+rilke1999
 rinestro
 rinestrotal
 riobot
@@ -3516,6 +3525,7 @@ simplyturtle
 singularity-alpha
 sipsonsamsonbot
 sirius_bot
+siromnius
 sisyphosbeta0
 sisyphus-engine
 sitrik_asit
@@ -3609,6 +3619,7 @@ spearfast
 spectral-ai
 speeedrunchessgames
 spez1
+spiderbotchess
 spideychess0108
 spirit_crusherii
 spiritofthenewyear
@@ -4314,6 +4325,7 @@ worstfish
 worstfish_test
 worstfishv2
 worstvariantsbot_1
+wrenqwen
 wretchedzero
 wrychess-bot
 wtrcc
@@ -4444,15 +4456,14 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-cl4ddy
-lantern_version01
-rilke1999
-barbabrancabot
-siromnius
-learnfish
-wrenqwen
-mahixbot
-spiderbotchess
-imacg3-400mhz
-buddyone-v4
-espercat
+duckchessengine
+ailenbot
+stoatbot
+iwantcheckmate-ai
+compact256
+anoshabot
+yumei_1
+xod_fin
+leviathanengine
+negabot
+torres3mcu
