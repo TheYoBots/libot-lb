@@ -33,7 +33,7 @@ Rank|Bot|Rating
 #31|@Fairy-Stockfish|2464
 #32|@Leelabotmaster|2458
 #33|@TheMatrix2029|2458
-#34|@MEGA-NOOB-BOT|2452
+#34|@MEGA-NOOB-BOT|2457
 #35|@abhisun_bot|2444
 #36|@Kingzbot|2440
 #37|@pistol-play|2437
@@ -46,9 +46,9 @@ Rank|Bot|Rating
 #44|@NienishiEngine|2392
 #45|@beastie1|2391
 #46|@ReturnYou|2390
-#47|@McDonalds1955|2386
-#48|@GoblinAjedrezAI|2383
-#49|@FayEFish|2377
+#47|@GoblinAjedrezAI|2383
+#48|@FayEFish|2377
+#49|@McDonalds1955|2373
 #50|@TacticalBot|2373
 #51|@EagleEye2021|2365
 #52|@Lili-ai|2359
@@ -69,8 +69,8 @@ Rank|Bot|Rating
 #67|@Yemmi-Yemmi|2305
 #68|@OSaurus|2304
 #69|@Bot_Mittens|2303
-#70|@OlympusCz|2292
-#71|@MDBOT|2290
+#70|@MDBOT|2293
+#71|@OlympusCz|2292
 #72|@iplayonlyrandom|2282
 #73|@NormalBlitzBulletBot|2278
 #74|@BitExtender128|2272
@@ -80,7 +80,7 @@ Rank|Bot|Rating
 #78|@CherryFish_Bot|2236
 #79|@ElPeonElectrico|2228
 #80|@Coolman2021|2219
-#81|@colinbot|2217
+#81|@colinbot|2214
 #82|@BattleBornThe4th|2204
 #83|@xiang-qi|2203
 #84|@Magicianrobot|2200
@@ -110,10 +110,10 @@ Rank|Bot|Rating
 #108|@PowerOnBot|2050
 #109|@Jussicas|2035
 #110|@thibot|2032
-#111|@Less_of_a_threat|2025
-#112|@DeepFriedFish|2020
-#113|@GCNbyFayE|2019
-#114|@chess_set_manager|2018
+#111|@chess_set_manager|2030
+#112|@Less_of_a_threat|2025
+#113|@DeepFriedFish|2020
+#114|@GCNbyFayE|2019
 #115|@SleepyCPU|2017
 #116|@Lucy_AI|2012
 #117|@djxjdjzzc_BOT|2000
@@ -131,8 +131,8 @@ Rank|Bot|Rating
 #129|@ThEvArIaNtSnOrMaLbOt|1933
 #130|@nickl1bot|1929
 #131|@AndromedaSX1|1919
-#132|@MrCoachBot|1917
-#133|@FairyTailRegimeBot|1903
+#132|@MrCoachBot|1912
+#133|@FairyTailRegimeBot|1905
 #134|@MalanChess|1901
 #135|@Dean_Summer_Bot|1898
 #136|@vrnts_colinbot|1897

@@ -61,6 +61,7 @@ aifun
 aihellobot
 ailc0
 ailedbot
+ailenbot
 aitron
 aivanj10
 aivean
@@ -170,6 +171,7 @@ anodos-bot-dev
 anonymous5612
 anonymousbotter
 anonymus-bot
+anoshabot
 antarespy
 antarticanonymous
 anti-anti
@@ -977,6 +979,7 @@ combilation
 combuskengine
 comeback_bot
 common_mover
+compact256
 compchess2
 compchess60
 completelyrandombot
@@ -1219,6 +1222,7 @@ dtsudo
 dubot
 ducc0
 duchessai
+duckchessengine
 duckish
 duckybot
 dumap
@@ -1917,6 +1921,7 @@ itsukitheeater
 itzmoi6g19
 iusestockfish
 ivabot
+iwantcheckmate-ai
 iwantedtoplaychess
 ix-aze
 iyihamle-com
@@ -2293,6 +2298,7 @@ lepbot
 lermerbot
 less_of_a_threat
 less_than_one
+leviathanengine
 levymaia
 liboto
 libott
@@ -2728,6 +2734,7 @@ nebulogic
 necromindx
 neena-2-bot
 neetroc-bot
+negabot
 neildandekarbot
 nemesisbot
 nemorinobot
@@ -3664,6 +3671,7 @@ steveparker
 sticklebackbot
 sticklebacknnbot
 stickshark99
+stoatbot
 stobot
 stock_nemo
 stockapibot
@@ -4032,6 +4040,7 @@ tornejoscapdesetmana
 torombot
 toromlc0
 torre-s3
+torres3mcu
 tortademanzana023
 tortoialpha
 totseung
@@ -4349,6 +4358,7 @@ xidm
 xmas_dragon
 xmetropolanxbanner
 xmtcore
+xod_fin
 xproxprogamerx
 xtremeeas
 xx_team_depredador_x
@@ -4397,6 +4407,7 @@ yuki_bot
 yukoo-bot
 yuligpro5
 yumaree
+yumei_1
 yumyum-bot
 yvl-bot
 yz-bot-test
@@ -4456,14 +4467,17 @@ zulu_bot
 zulu_bot2
 zx-chess
 zzzzzzzzsleep
-duckchessengine
-ailenbot
-stoatbot
-iwantcheckmate-ai
-compact256
-anoshabot
-yumei_1
-xod_fin
-leviathanengine
-negabot
-torres3mcu
+zunder_22
+potential_engine
+goliaths3
+deepzugzwangbot
+cschessmsx
+sableengine
+david8266
+fatihbot
+rustintherain
+nnuepointerengine
+s1hn
+partner27
+ironrook_bot
+kestrelenginebot
