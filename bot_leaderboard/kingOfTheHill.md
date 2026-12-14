@@ -2,13 +2,13 @@ Rank|Bot|Rating
 ---|---|---
 #1|@ToromBot|2455
 #2|@MEGA-NOOB-BOT|2379
-#3|@RaspFish|2246
+#3|@RaspFish|2234
 #4|@c-t-r-l|2205
 #5|@McDonalds1955|2194
 #6|@DarkOnBot|2175
-#7|@MDBOT|2072
-#8|@colinbot|1955
-#9|@chess_set_manager|1908
+#7|@MDBOT|2049
+#8|@colinbot|1968
+#9|@chess_set_manager|1905
 #10|@OpeningsBot|1852
 #11|@JongsungKim|1606
 #12|@puisne|1567
