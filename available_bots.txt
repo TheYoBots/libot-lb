@@ -708,6 +708,7 @@ caissaix
 calcili
 calciumbot
 calciumengine
+calibanbot
 calico1
 calliopean_account
 callmecool
@@ -1124,6 +1125,7 @@ deepkalle
 deepllama
 deepmindbot
 deepprocyon
+deepseekbot
 deepsquare-ai
 deepzugzwangbot
 defenchessofficial
@@ -1421,6 +1423,7 @@ fchess-bot
 fdg-bot_1718
 featbeweir
 feeks99
+felabot
 feligamer
 felinebot
 felipe_bot_53
@@ -1450,7 +1453,9 @@ firelearn-dev
 fireofficial
 firetorchv2
 firstrobot
+fischer_bench
 fischer_bot
+fischerrosenwald1956
 fish-engine
 fishadmiral
 fishfingersmcgee
@@ -1552,6 +1557,7 @@ garamdharam
 garbobot
 garntbot
 gatechesstest19xkl0
+gazihamle
 gbcb
 gbot113
 gc1bot
@@ -1572,6 +1578,7 @@ geraldbot
 geraldbot2
 geraldleebetafish
 geraltorivia
+germaz
 getcheckmatedgame
 getcr3ampied
 getfun
@@ -1647,6 +1654,7 @@ grandchessbot
 grandmaplays
 grandmasterrandom
 grandmasters_1
+grandpafish
 grandq_ai
 grapechessengine
 graphene-64
@@ -2025,6 +2033,7 @@ justdvl_bot
 justinbot
 juulesplusplus
 jwsus
+jychessbot
 jzjxzwxp4dpbxg7bot
 k_love_i
 k_shi_bot
@@ -3321,6 +3330,7 @@ rockychessone
 rodent-iv
 rodent-v
 rodeobot
+rodrisala-bot
 romanticbot
 romanticbot2
 romobot
@@ -3587,6 +3597,7 @@ slvov-bot
 slychessbot
 smallbrainpy
 smartfellabot
+smartfellaplusbot
 smartieandyou
 smartysprout
 smasher23445
@@ -3867,6 +3878,7 @@ tappobot
 taske-eman
 tasmanrevenge
 taubertdietaubejs
+taudambot
 tazo-tush
 tbhonbot
 tchessbot
@@ -4353,6 +4365,7 @@ wrychess-bot
 wtrcc
 wujabbot
 wunderbot
+wustite
 wyxx210704_bot
 x2-itl
 xadreco
@@ -4444,6 +4457,8 @@ zas_en_toda_la_boca
 zasdl
 ze_rook
 zeekat
+zehnter
+zenithfrost
 zeno-bot
 zeputikkubot
 zer0_tw0
@@ -4481,18 +4496,12 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-taudambot
-gazihamle
-felabot
-smartfellaplusbot
-calibanbot
-germaz
-rodrisala-bot
-wustite
-deepseekbot
-zehnter
-fischer_bench
-zenithfrost
-fischerrosenwald1956
-jychessbot
-grandpafish
+subject_ayanokoji
+book-bot
+aegis-chess-engine
+bot-caissal2
+aoi-flow
+pulsepatzer
+puzzlefox
+gmb0t
+kebnebot

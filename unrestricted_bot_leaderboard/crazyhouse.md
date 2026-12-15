@@ -35,9 +35,9 @@ Rank|Bot|Rating
 #33|@TheMatrix2029|2458
 #34|@abhisun_bot|2444
 #35|@Kingzbot|2440
-#36|@MEGA-NOOB-BOT|2438
-#37|@pistol-play|2437
-#38|@RaspFish|2437
+#36|@pistol-play|2437
+#37|@RaspFish|2437
+#38|@MEGA-NOOB-BOT|2428
 #39|@bot1e|2422
 #40|@Bot1nokk|2422
 #41|@SF_Bot1nok|2408
@@ -64,7 +64,7 @@ Rank|Bot|Rating
 #62|@calico1|2331
 #63|@lord-bot|2329
 #64|@DarkOnBot|2325
-#65|@MDBOT|2310
+#65|@MDBOT|2313
 #66|@catalanbotI|2307
 #67|@SuperGame5|2307
 #68|@Yemmi-Yemmi|2305
@@ -80,7 +80,7 @@ Rank|Bot|Rating
 #78|@CherryFish_Bot|2236
 #79|@ElPeonElectrico|2228
 #80|@Coolman2021|2219
-#81|@colinbot|2209
+#81|@colinbot|2208
 #82|@BattleBornThe4th|2204
 #83|@xiang-qi|2203
 #84|@Magicianrobot|2200
@@ -110,7 +110,7 @@ Rank|Bot|Rating
 #108|@PowerOnBot|2050
 #109|@Jussicas|2035
 #110|@thibot|2032
-#111|@chess_set_manager|2028
+#111|@chess_set_manager|2025
 #112|@Less_of_a_threat|2025
 #113|@DeepFriedFish|2020
 #114|@GCNbyFayE|2019
@@ -126,12 +126,12 @@ Rank|Bot|Rating
 #124|@BattleBornThe3rd|1965
 #125|@mrchessmanager|1962
 #126|@JAXMAN_N|1959
-#127|@Hyper-Stockfish|1947
-#128|@PolyBOT|1945
-#129|@MrCoachBot|1939
-#130|@ThEvArIaNtSnOrMaLbOt|1933
-#131|@nickl1bot|1929
-#132|@FairyTailRegimeBot|1924
+#127|@FairyTailRegimeBot|1952
+#128|@Hyper-Stockfish|1947
+#129|@PolyBOT|1945
+#130|@MrCoachBot|1933
+#131|@ThEvArIaNtSnOrMaLbOt|1933
+#132|@nickl1bot|1929
 #133|@AndromedaSX1|1919
 #134|@MalanChess|1901
 #135|@Dean_Summer_Bot|1898
@@ -148,7 +148,7 @@ Rank|Bot|Rating
 #146|@legendbot1|1866
 #147|@MyNameIsSpeeedy|1861
 #148|@Bot_AOOP11|1858
-#149|@OpeningsBot|1835
+#149|@OpeningsBot|1839
 #150|@AnUtterlyKarBot|1829
 #151|@Dong_Xiao_Yuan|1829
 #152|@Alehkine_cat|1828
@@ -254,7 +254,7 @@ Rank|Bot|Rating
 #252|@MrDeepSeekGPT|1339
 #253|@Harry_Potterz|1337
 #254|@RatKingBot|1321
-#255|@BubbleBot2|1319
+#255|@BubbleBot2|1315
 #256|@escarbo|1304
 #257|@admin-bot|1297
 #258|@GravityStorm|1293
