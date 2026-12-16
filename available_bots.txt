@@ -32,6 +32,7 @@ admin-bot
 admonitor
 ae_test
 aebroadusbotter
+aegis-chess-engine
 aerialsbot
 aeternusmaster
 aetherbot
@@ -191,6 +192,7 @@ anton_bot
 antonbot
 anutterlykarbot
 anytimemode
+aoi-flow
 apbp
 apexbot
 apexchess-bot
@@ -484,6 +486,7 @@ bongaclang
 bongcloudtest
 bonyabot
 booboobot
+book-bot
 booktester
 boom_bot
 boosted_maia_1300
@@ -503,6 +506,7 @@ bot-31795
 bot-4ku
 bot-bot-bot
 bot-botbot
+bot-caissal2
 bot-chocolate
 bot-feline
 bot-kut
@@ -1602,6 +1606,7 @@ gkr_b0t
 gladius_bot
 glorbo_evermorrow
 gluewinner
+gmb0t
 gnu4u
 gnupassant
 goats-of-bots
@@ -2066,6 +2071,7 @@ kazakhfirstbot
 kazumibot
 kbelludoo
 kdpchess
+kebnebot
 keks_bot
 kelpbot
 kepler_bot
@@ -3158,6 +3164,7 @@ psychedelicatomic
 ptit-biscuit
 puffinbot
 puisne
+pulsepatzer
 pumpkin-bot
 pumpkinlattebob
 pure-eman
@@ -3165,6 +3172,7 @@ purplehunter
 purwani
 pussaw
 puztel-bot
+puzzlefox
 pvice
 pvnode
 pychessbot
@@ -3795,6 +3803,7 @@ styx-chess
 styx_reckless
 sub_bot
 subgoal_chess
+subject_ayanokoji
 subnorbot
 succulent-bot
 sudobot_chess
@@ -4496,12 +4505,6 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-subject_ayanokoji
-book-bot
-aegis-chess-engine
-bot-caissal2
-aoi-flow
-pulsepatzer
-puzzlefox
-gmb0t
-kebnebot
+isacrificeitall
+jaxlbot
+easternknightbot

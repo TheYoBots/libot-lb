@@ -1,8 +1,8 @@
 Rank|Bot|Rating
 ---|---|---
-#1|@FairyTailRegimeBot|2223
-#2|@MEGA-NOOB-BOT|2223
-#3|@MrCoachBot|2222
+#1|@FairyTailRegimeBot|2228
+#2|@MEGA-NOOB-BOT|2222
+#3|@MrCoachBot|2217
 #4|@McDonalds1955|2211
 #5|@MDBOT|2209
 #6|@c-t-r-l|2207

@@ -7,9 +7,9 @@ Rank|Bot|Rating
 #5|@DarkOnBot|2361
 #6|@colinbot|2306
 #7|@chess_set_manager|2220
-#8|@MEGA-NOOB-BOT|2113
+#8|@MEGA-NOOB-BOT|2121
 #9|@MrCoachBot|2069
 #10|@FairyTailRegimeBot|2025
-#11|@OpeningsBot|2000
+#11|@OpeningsBot|1986
 #12|@To299d|1802
-#13|@BubbleBot2|1380
+#13|@BubbleBot2|1384
