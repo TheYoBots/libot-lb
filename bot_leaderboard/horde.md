@@ -2,12 +2,12 @@ Rank|Bot|Rating
 ---|---|---
 #1|@RaspFish|2712
 #2|@c-t-r-l|2491
-#3|@MDBOT|2487
-#4|@McDonalds1955|2447
-#5|@DarkOnBot|2361
+#3|@MDBOT|2489
+#4|@McDonalds1955|2448
+#5|@DarkOnBot|2368
 #6|@colinbot|2306
-#7|@chess_set_manager|2220
-#8|@MEGA-NOOB-BOT|2121
+#7|@chess_set_manager|2218
+#8|@MEGA-NOOB-BOT|2111
 #9|@MrCoachBot|2069
 #10|@FairyTailRegimeBot|2025
 #11|@OpeningsBot|1986

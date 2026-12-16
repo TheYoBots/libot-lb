@@ -1252,6 +1252,7 @@ e418imateapot
 eagleeye2021
 earn-4serpendity
 earthybot
+easternknightbot
 easychessherokubot
 easytutorialbot
 easywingg
@@ -1928,6 +1929,7 @@ ironrooks
 is_boss
 isaac_terminator
 isaacwb_bot
+isacrificeitall
 ishaan080808
 ishomea
 iskelt-corax
@@ -1963,6 +1965,7 @@ jasans_bot
 jasonbourne77
 jasperbot
 jaxakos13_bot
+jaxlbot
 jaxman_n
 jaymombot
 jbxlcbot
@@ -4505,6 +4508,10 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-isacrificeitall
-jaxlbot
-easternknightbot
+gargler-763
+pichichusautomatico
+weyew1
+excellbot
+shamatabot
+shimmie
+sudo12345
