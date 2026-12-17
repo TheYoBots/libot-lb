@@ -37,9 +37,9 @@ Rank|Bot|Rating
 #35|@Kingzbot|2440
 #36|@pistol-play|2437
 #37|@RaspFish|2437
-#38|@MEGA-NOOB-BOT|2426
-#39|@bot1e|2422
-#40|@Bot1nokk|2422
+#38|@bot1e|2422
+#39|@Bot1nokk|2422
+#40|@MEGA-NOOB-BOT|2414
 #41|@SF_Bot1nok|2408
 #42|@YoBot_v2|2394
 #43|@CloudBOT|2393
@@ -47,10 +47,10 @@ Rank|Bot|Rating
 #45|@beastie1|2391
 #46|@ReturnYou|2390
 #47|@GoblinAjedrezAI|2383
-#48|@FayEFish|2377
-#49|@TacticalBot|2373
-#50|@EagleEye2021|2365
-#51|@McDonalds1955|2365
+#48|@McDonalds1955|2378
+#49|@FayEFish|2377
+#50|@TacticalBot|2373
+#51|@EagleEye2021|2365
 #52|@abdcebot|2356
 #53|@Lili-ai|2354
 #54|@c-t-r-l|2352
@@ -64,7 +64,7 @@ Rank|Bot|Rating
 #62|@calico1|2331
 #63|@lord-bot|2329
 #64|@DarkOnBot|2325
-#65|@MDBOT|2319
+#65|@MDBOT|2318
 #66|@catalanbotI|2307
 #67|@SuperGame5|2307
 #68|@Yemmi-Yemmi|2305
@@ -109,7 +109,7 @@ Rank|Bot|Rating
 #107|@soulgar|2052
 #108|@PowerOnBot|2050
 #109|@Jussicas|2035
-#110|@chess_set_manager|2034
+#110|@chess_set_manager|2033
 #111|@thibot|2032
 #112|@Less_of_a_threat|2025
 #113|@DeepFriedFish|2020
@@ -148,7 +148,7 @@ Rank|Bot|Rating
 #146|@legendbot1|1866
 #147|@MyNameIsSpeeedy|1861
 #148|@Bot_AOOP11|1858
-#149|@OpeningsBot|1839
+#149|@OpeningsBot|1843
 #150|@StoatBot|1832
 #151|@AnUtterlyKarBot|1829
 #152|@Dong_Xiao_Yuan|1829
@@ -187,9 +187,9 @@ Rank|Bot|Rating
 #185|@Isaacwb_BOT|1640
 #186|@Monastedrez|1634
 #187|@SriLankaChess|1623
-#188|@JongsungKim|1617
-#189|@Viet_BOT|1617
-#190|@goldinho1bot|1616
+#188|@Viet_BOT|1617
+#189|@goldinho1bot|1616
+#190|@JongsungKim|1616
 #191|@david9426_bot|1611
 #192|@CloudBotZero|1599
 #193|@PetersTestBot|1599
@@ -255,7 +255,7 @@ Rank|Bot|Rating
 #253|@MrDeepSeekGPT|1339
 #254|@Harry_Potterz|1337
 #255|@RatKingBot|1321
-#256|@BubbleBot2|1317
+#256|@BubbleBot2|1314
 #257|@escarbo|1304
 #258|@admin-bot|1297
 #259|@GravityStorm|1293

@@ -4515,3 +4515,13 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
+nullpointerengine
+arsbot
+infarchess_bot
+piratesboy-dev
+officalshadowbot
+arsenic_bot
+mako_engine
+ovaltable
+voidedfish
+saleybot

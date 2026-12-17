@@ -64,9 +64,9 @@ Rank|Bot|Rating
 #62|@Coffee_House_Carl|2300
 #63|@Xmas_dragon|2300
 #64|@Ujwal1001|2297
-#65|@chmod-bot|2296
-#66|@robiachess|2295
-#67|@Quanticade|2286
+#65|@robiachess|2295
+#66|@Quanticade|2286
+#67|@chmod-bot|2285
 #68|@mrohCentaur|2285
 #69|@Toodfish|2273
 #70|@Cheng-4|2269
@@ -99,7 +99,7 @@ Rank|Bot|Rating
 #97|@Digi-bot|2192
 #98|@IAMSTOCKFISH123|2192
 #99|@OpeningsBot|2191
-#100|@ben-bot|2183
+#100|@ben-bot|2190
 #101|@GothamChessBot|2183
 #102|@JurdBird|2178
 #103|@Nowinforyoukid|2177
