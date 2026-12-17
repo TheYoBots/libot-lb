@@ -49,7 +49,7 @@ Rank|Bot|Rating
 #47|@MDBOT|2257
 #48|@YoBot_v2|2257
 #49|@ToromBot|2250
-#50|@McDonalds1955|2235
+#50|@McDonalds1955|2240
 #51|@OlympusCz|2231
 #52|@beastie1|2215
 #53|@Vinh_VariantsBot|2215
@@ -61,9 +61,9 @@ Rank|Bot|Rating
 #59|@YellowFlash_v2|2200
 #60|@c-t-r-l|2193
 #61|@SuperGame5|2193
-#62|@RaspFish|2186
-#63|@DeepFriedFish|2185
-#64|@DarkOnBot|2180
+#62|@DeepFriedFish|2185
+#63|@DarkOnBot|2180
+#64|@RaspFish|2180
 #65|@virus_exe-bot|2180
 #66|@FairyTailRegimeBot|2174
 #67|@ReallyCrazyBOT|2172
@@ -140,7 +140,7 @@ Rank|Bot|Rating
 #138|@JongsungKim|1835
 #139|@ThEvArIaNtSnOrMaLbOt|1835
 #140|@StoatBot|1833
-#141|@Subject_Ayanokoji|1827
+#141|@Subject_Ayanokoji|1826
 #142|@CloudBotZero|1818
 #143|@TeamChelsie|1818
 #144|@Storm_Shadow2012|1817
@@ -244,9 +244,9 @@ Rank|Bot|Rating
 #242|@DavidsGuterBot|1199
 #243|@heatseeker223|1191
 #244|@admin-bot|1188
-#245|@pawnrobot|1179
-#246|@Ujwal1001|1179
-#247|@genesis1bot|1175
+#245|@Ujwal1001|1179
+#246|@genesis1bot|1175
+#247|@pawnrobot|1175
 #248|@Just-a-random-bot|1171
 #249|@duythong1402|1165
 #250|@Boom_Bot|1155

@@ -66,7 +66,7 @@ Rank|Bot|Rating
 #64|@xiang-qi|2268
 #65|@CocopikachuBOT|2265
 #66|@ReturnYou|2264
-#67|@Belzedarian|2261
+#67|@Belzedarian|2263
 #68|@chesshyperbot|2260
 #69|@SCP079|2259
 #70|@Johnsun|2257
@@ -108,9 +108,9 @@ Rank|Bot|Rating
 #106|@Worldplayer035bot|2173
 #107|@abdcebot|2169
 #108|@Magnus-BOT|2169
-#109|@FairyTailRegimeBot|2167
-#110|@OurBot|2166
-#111|@RaspFish|2166
+#109|@RaspFish|2168
+#110|@FairyTailRegimeBot|2167
+#111|@OurBot|2166
 #112|@CrayyBot|2165
 #113|@GodelEscherBot|2161
 #114|@The_dragon_bot|2160
@@ -402,7 +402,7 @@ Rank|Bot|Rating
 #400|@clrsrc_lc0|1168
 #401|@Jaymombot|1166
 #402|@SipsonsamsonBOT|1161
-#403|@pawnrobot|1155
+#403|@pawnrobot|1153
 #404|@escarbo|1138
 #405|@Happy_One|1138
 #406|@genesis1bot|1135
@@ -420,7 +420,7 @@ Rank|Bot|Rating
 #418|@TheLegitLegend2|1032
 #419|@Pix-Chess|1031
 #420|@Hand_coded_ai_90565|1013
-#421|@Trident-bot|979
+#421|@Trident-bot|990
 #422|@ZX-Chess|946
 #423|@BogoBot|945
 #424|@BubbleBot2|945

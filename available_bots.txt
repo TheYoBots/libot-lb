@@ -1379,6 +1379,7 @@ evilfreak
 evolve_bot
 ew-bot
 ewhgdvjeafd
+excellbot
 exogenetic-bot
 expectedoutcome
 expecto_patronum_the
@@ -1560,6 +1561,7 @@ gapple_2
 gapple_classical
 garamdharam
 garbobot
+gargler-763
 garntbot
 gatechesstest19xkl0
 gazihamle
@@ -3040,6 +3042,7 @@ phoenix_engine
 phoenixleyi
 physbot
 pi0w
+pichichusautomatico
 picosargon
 pideciomerusta
 piebot
@@ -3516,6 +3519,7 @@ shallowlearnbot
 shallowredbot
 shallowredfish
 shalmaneser42
+shamatabot
 shardbot
 shark-engine
 sharkbot
@@ -3531,6 +3535,7 @@ shashchesspower
 shayanytbot
 shedletskybot
 sherlockholmes_221
+shimmie
 shineshou90_bot
 shirozer0
 shocky_bot
@@ -3809,6 +3814,7 @@ subgoal_chess
 subject_ayanokoji
 subnorbot
 succulent-bot
+sudo12345
 sudobot_chess
 suerberk
 sugar_xpro_nn
@@ -4328,6 +4334,7 @@ weissbot
 wejbek
 weledar-bot
 wenndiesoldatbot
+weyew1
 weyyyyyyyyyyyyyyyyyy
 whale_1
 whatsanikitosikhuh
@@ -4508,10 +4515,3 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-gargler-763
-pichichusautomatico
-weyew1
-excellbot
-shamatabot
-shimmie
-sudo12345

@@ -140,8 +140,8 @@ Rank|Bot|Rating
 #138|@TeamChelsie|2331
 #139|@kowalabi|2328
 #140|@AI69|2312
-#141|@Kizburb|2307
-#142|@anti-bot|2306
+#141|@anti-bot|2307
+#142|@Kizburb|2307
 #143|@MagicverseBOT|2306
 #144|@abhisun_bot|2305
 #145|@NienishiEngine|2304
@@ -150,8 +150,8 @@ Rank|Bot|Rating
 #148|@GodelEscherBot|2284
 #149|@HakoAI|2283
 #150|@Dean_Summer_Bot|2279
-#151|@NilatacBot|2273
-#152|@Johnsun|2269
+#151|@Johnsun|2269
+#152|@NilatacBot|2264
 #153|@SkyBlaster|2254
 #154|@QiOui|2248
 #155|@mrchessmanager|2240
@@ -194,7 +194,7 @@ Rank|Bot|Rating
 #192|@JemBok|2080
 #193|@Martuni|2079
 #194|@clementyne1|2078
-#195|@CatNail|2073
+#195|@CatNail|2069
 #196|@ZamuChess|2049
 #197|@malpamat|2040
 #198|@Botzer|2020

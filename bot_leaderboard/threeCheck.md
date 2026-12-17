@@ -2,11 +2,11 @@ Rank|Bot|Rating
 ---|---|---
 #1|@MEGA-NOOB-BOT|2283
 #2|@MDBOT|2257
-#3|@McDonalds1955|2235
+#3|@McDonalds1955|2240
 #4|@colinbot|2211
 #5|@c-t-r-l|2193
-#6|@RaspFish|2186
-#7|@DarkOnBot|2180
+#6|@DarkOnBot|2180
+#7|@RaspFish|2180
 #8|@FairyTailRegimeBot|2174
 #9|@Lili-ai|2137
 #10|@chess_set_manager|2118
@@ -16,4 +16,4 @@ Rank|Bot|Rating
 #14|@Bottios|1418
 #15|@BubbleBot2|1314
 #16|@DavidsGuterBot|1199
-#17|@pawnrobot|1179
+#17|@pawnrobot|1175
