@@ -1,7 +1,7 @@
 Rank|Bot|Rating
 ---|---|---
 #1|@MEGA-NOOB-BOT|2414
-#2|@McDonalds1955|2378
+#2|@McDonalds1955|2372
 #3|@Lili-ai|2354
 #4|@c-t-r-l|2352
 #5|@DarkOnBot|2325

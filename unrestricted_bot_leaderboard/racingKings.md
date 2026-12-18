@@ -96,11 +96,11 @@ Rank|Bot|Rating
 #94|@OlympusCz|2200
 #95|@Trainspotter|2200
 #96|@RaspFish|2197
-#97|@SuperGame5|2196
-#98|@RacingKingsBot_1|2195
-#99|@Lili-ai|2194
-#100|@Hyper-Stockfish|2189
-#101|@yumei_1|2187
+#97|@yumei_1|2197
+#98|@SuperGame5|2196
+#99|@RacingKingsBot_1|2195
+#100|@Lili-ai|2194
+#101|@Hyper-Stockfish|2189
 #102|@Johnsun|2181
 #103|@HuxZero|2176
 #104|@AnUtterlyKarBot|2174

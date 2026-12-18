@@ -6,9 +6,9 @@ Rank|Bot|Rating
 #4|@CuteBot|3191
 #5|@pawny_bot|3113
 #6|@SAISRANKARTHIK_7|3071
-#7|@pirates1|3051
-#8|@djxjdjzzc_BOT|3049
-#9|@Ojdaw1|3041
+#7|@Ojdaw1|3051
+#8|@pirates1|3051
+#9|@djxjdjzzc_BOT|3049
 #10|@SleepyCPU|3020
 #11|@KestrelStrike|3004
 #12|@RockingSuperstars|3003
