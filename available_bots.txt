@@ -11,6 +11,7 @@ abdcebot
 abhijithhisbot
 abhinav-bot
 abhisun_bot
+abirbot
 abood_alkayyali_02
 abotofabotofabot
 abotwith3200rating
@@ -84,6 +85,7 @@ alejbot
 alemor64
 aleph_bot_d6
 aleph_engine
+alex9347_engine
 alexagarry-bot
 alexandrya
 alexeybot
@@ -4525,5 +4527,13 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-alex9347_engine
-abirbot
+sunsnake-engine
+satrancturnuvasibot
+livefishbot
+dhirajbhosale
+jass_b628
+thesilentthundergod
+sockfishengine
+chessailab
+gortbot
+sketchmate-bot
