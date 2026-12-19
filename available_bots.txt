@@ -841,6 +841,7 @@ chess_set_manager
 chess_star_01
 chess_technik
 chessai4f
+chessailab
 chessandtechsbot
 chessatronbot
 chessblight
@@ -1168,6 +1169,7 @@ dfy-bot
 dgt-ai
 dgt-test
 dhiltonxyz
+dhirajbhosale
 diepx
 diffusearchv0
 diggydiggyhole
@@ -1646,6 +1648,7 @@ goofyhuman
 goopis
 gopandafish
 gorinko_fun_bot
+gortbot
 gothambotmaia
 gothamchessbot
 goutambot
@@ -1971,6 +1974,7 @@ janzari92
 jasans_bot
 jasonbourne77
 jasperbot
+jass_b628
 jaxakos13_bot
 jaxlbot
 jaxman_n
@@ -2367,6 +2371,7 @@ littlepatricia
 littleply
 littlesamsun
 littletony
+livefishbot
 lizzardbot
 lk-stockfish
 llianc_bot
@@ -3461,6 +3466,7 @@ sashachessengine
 satranc-efendisi
 satranc_kazansin_bot
 satrancbazyt
+satrancturnuvasibot
 saturn-moon
 saturnbot
 satyakeswara_bot
@@ -3590,6 +3596,7 @@ sixteen-sixty
 sixtyfourengine
 sj_norbot
 skakoengine
+sketchmate-bot
 skiazbot
 skiullofficial
 skvrwl
@@ -3642,6 +3649,7 @@ snappingturtlebot
 sneakybot21
 sobrietybot
 soccerbot
+sockfishengine
 sofcheck
 soggiestshrimp
 sohamchessbot
@@ -3843,6 +3851,7 @@ sunfish_rs
 sunfish_rs_v2
 suniferia
 sunrise-reflections
+sunsnake-engine
 sunstone_bot
 super_sus
 superbot090
@@ -4019,6 +4028,7 @@ thepinecone1
 thequantumfish
 thera_engine
 theshadowengine
+thesilentthundergod
 thesophomore1902
 thesystem_bot
 thethanosbot
@@ -4527,13 +4537,11 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-sunsnake-engine
-satrancturnuvasibot
-livefishbot
-dhirajbhosale
-jass_b628
-thesilentthundergod
-sockfishengine
-chessailab
-gortbot
-sketchmate-bot
+flychess313
+chessmind123vip
+willi-bot
+otalzero
+vezirbot
+prometheus_truce
+vulpobot
+marsengine

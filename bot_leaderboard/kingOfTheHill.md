@@ -2,8 +2,8 @@ Rank|Bot|Rating
 ---|---|---
 #1|@MEGA-NOOB-BOT|2356
 #2|@RaspFish|2229
-#3|@McDonalds1955|2212
-#4|@DarkOnBot|2170
+#3|@McDonalds1955|2202
+#4|@DarkOnBot|2173
 #5|@MrCoachBot|2094
 #6|@FairyTailRegimeBot|2088
 #7|@MDBOT|2063
@@ -12,5 +12,5 @@ Rank|Bot|Rating
 #10|@OpeningsBot|1855
 #11|@JongsungKim|1620
 #12|@BubbleBot2|1303
-#13|@DavidsGuterBot|1229
+#13|@DavidsGuterBot|1227
 #14|@pawnrobot|1077

@@ -10,3 +10,4 @@ Rank|Bot|Rating
 #8|@colinbot|2162
 #9|@chess_set_manager|1987
 #10|@OpeningsBot|1609
+#11|@BubbleBot2|1289
