@@ -1,6 +1,6 @@
 Rank|Bot|Rating
 ---|---|---
-#1|@MEGA-NOOB-BOT|2230
+#1|@MEGA-NOOB-BOT|2231
 #2|@FairyTailRegimeBot|2224
 #3|@MrCoachBot|2217
 #4|@McDonalds1955|2211
@@ -8,6 +8,6 @@ Rank|Bot|Rating
 #6|@RaspFish|2197
 #7|@Lili-ai|2194
 #8|@colinbot|2162
-#9|@chess_set_manager|1987
+#9|@chess_set_manager|1985
 #10|@OpeningsBot|1609
-#11|@BubbleBot2|1289
+#11|@BubbleBot2|1285

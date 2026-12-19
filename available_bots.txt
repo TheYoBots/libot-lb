@@ -889,6 +889,7 @@ chessmaster6k
 chessmasterbot5
 chessmasterofin2012
 chessmaxxing_bot
+chessmind123vip
 chessmind_bot
 chessmindbot
 chessmindbots
@@ -1495,6 +1496,7 @@ flower-queen
 flowerlilac
 fluffballcuddly
 flybrainchess
+flychess313
 flying-dutchman-bot
 flying-rebel
 fn_waldi
@@ -2514,6 +2516,7 @@ markuspvpbot
 marlia123456
 marlinchessbot
 marsbot
+marsengine
 martianbot
 martuni
 marvin-1200
@@ -2968,6 +2971,7 @@ os-mac22
 os23mac
 osaurus
 osimo
+otalzero
 ourbot
 ovaltable
 overfitted
@@ -3161,6 +3165,7 @@ projectgambit
 projecthuman
 prokopakop
 prometheus-bot
+prometheus_truce
 prosperobot
 proteussf
 proteussf-aureo
@@ -4263,6 +4268,7 @@ veronika33_cze
 very-good-chess-bot
 verylowsodium-bot
 vetinari_computer
+vezirbot
 vezzickbot
 vi-rock-chess
 vic98lg
@@ -4309,6 +4315,7 @@ votechess
 votemymove
 vpbot
 vrnts_colinbot
+vulpobot
 vvrr
 vvv0rtex_bot
 vynnik
@@ -4366,6 +4373,7 @@ why_this_bot_exists
 whychess-bot
 wildorderbot
 willbochessengine
+willi-bot
 williamengine
 williamgasaad
 winchess_bot
@@ -4537,11 +4545,11 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-flychess313
-chessmind123vip
-willi-bot
-otalzero
-vezirbot
-prometheus_truce
-vulpobot
-marsengine
+engine_404
+hordecasualbot
+nilsfish
+friedchess-bot
+oulipawn
+rictuschess
+ai-archer
+salmaandpeter

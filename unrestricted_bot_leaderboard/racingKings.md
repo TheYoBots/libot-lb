@@ -74,7 +74,7 @@ Rank|Bot|Rating
 #72|@GodelEscherBot|2244
 #73|@ReturnYou|2234
 #74|@abdcebot|2233
-#75|@MEGA-NOOB-BOT|2230
+#75|@MEGA-NOOB-BOT|2231
 #76|@bot1e|2229
 #77|@ResoluteBot|2225
 #78|@XXIstCentury|2225
@@ -85,8 +85,8 @@ Rank|Bot|Rating
 #83|@McDonalds1955|2211
 #84|@MDBOT|2211
 #85|@DarkOnBot|2210
-#86|@Zer0_Tw0|2210
-#87|@yumei_1|2209
+#86|@yumei_1|2210
+#87|@Zer0_Tw0|2210
 #88|@c-t-r-l|2207
 #89|@AIAlphaAI|2200
 #90|@Berserk12-X|2200
@@ -124,7 +124,7 @@ Rank|Bot|Rating
 #122|@Crepusculum|2036
 #123|@EstmileBot|2018
 #124|@OSaurus|2001
-#125|@chess_set_manager|1987
+#125|@chess_set_manager|1985
 #126|@Less_of_a_threat|1979
 #127|@BGSBot|1969
 #128|@Yemmi-Yemmi|1964
@@ -186,10 +186,10 @@ Rank|Bot|Rating
 #184|@JemBok|1616
 #185|@OpeningsBot|1609
 #186|@aliooooooo444|1596
-#187|@clementyne1|1576
-#188|@HiddeNL|1573
-#189|@TheSystem_Bot|1572
-#190|@JongsungKim|1570
+#187|@JongsungKim|1577
+#188|@clementyne1|1576
+#189|@HiddeNL|1573
+#190|@TheSystem_Bot|1572
 #191|@QuickLiquid|1555
 #192|@faith_bot|1514
 #193|@malpamat|1513
@@ -233,8 +233,8 @@ Rank|Bot|Rating
 #231|@goldinho1bot|1311
 #232|@Groot123456|1306
 #233|@BOT-2021|1300
-#234|@BubbleBot2|1289
-#235|@Boom_Bot|1286
+#234|@Boom_Bot|1286
+#235|@BubbleBot2|1285
 #236|@Bot-2564|1284
 #237|@dragoodle|1282
 #238|@Trident-bot|1281
