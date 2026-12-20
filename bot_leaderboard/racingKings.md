@@ -7,7 +7,7 @@ Rank|Bot|Rating
 #5|@MDBOT|2211
 #6|@RaspFish|2197
 #7|@Lili-ai|2194
-#8|@colinbot|2162
+#8|@colinbot|2164
 #9|@chess_set_manager|1985
 #10|@OpeningsBot|1609
 #11|@BubbleBot2|1285

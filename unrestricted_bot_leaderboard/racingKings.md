@@ -85,9 +85,9 @@ Rank|Bot|Rating
 #83|@McDonalds1955|2211
 #84|@MDBOT|2211
 #85|@DarkOnBot|2210
-#86|@yumei_1|2210
-#87|@Zer0_Tw0|2210
-#88|@c-t-r-l|2207
+#86|@Zer0_Tw0|2210
+#87|@c-t-r-l|2207
+#88|@yumei_1|2204
 #89|@AIAlphaAI|2200
 #90|@Berserk12-X|2200
 #91|@CherryFish_Bot|2200
@@ -105,7 +105,7 @@ Rank|Bot|Rating
 #103|@HuxZero|2176
 #104|@AnUtterlyKarBot|2174
 #105|@RockingSuperstars|2169
-#106|@colinbot|2162
+#106|@colinbot|2164
 #107|@knight_128|2144
 #108|@Kizburb|2126
 #109|@mc-king-098|2124
@@ -155,8 +155,8 @@ Rank|Bot|Rating
 #153|@DrSmartBugs|1790
 #154|@SriLankaChess|1784
 #155|@YoBot_v1|1782
-#156|@Bot2000|1767
-#157|@puisne|1754
+#156|@puisne|1774
+#157|@Bot2000|1767
 #158|@B0T5_RU13|1749
 #159|@MMC_HUANGBAI|1748
 #160|@BattleBornThe3rd|1743

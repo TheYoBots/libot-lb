@@ -48,6 +48,7 @@ agnay_202524
 ahavaisbotting
 ahmedzhanov
 ahmet-botahmet
+ai-archer
 ai-con
 ai-electro
 ai-energy
@@ -1341,6 +1342,7 @@ endspiel-pi
 enduring_leela
 energyofbeingbot
 engasaad-bot
+engine_404
 enginearg
 enginefromscratch
 enginehighlvl
@@ -1519,6 +1521,7 @@ fred-fast-chess
 freddystehtaufteddy
 freddyybot
 freedbeast
+friedchess-bot
 friendlybot_1700
 friendoftosik2
 friesai
@@ -1806,6 +1809,7 @@ honzovy-sachy-2
 hoon_bot
 hopebest
 hoplites
+hordecasualbot
 horvix
 hostfish
 hotleela
@@ -2830,6 +2834,7 @@ nikitosikvariantsbot
 nikolaengine_lux
 nilatacbot
 nilesrogoff_chessbot
+nilsfish
 nimbochromis
 nimfish
 nimsilubot
@@ -2972,6 +2977,7 @@ os23mac
 osaurus
 osimo
 otalzero
+oulipawn
 ourbot
 ovaltable
 overfitted
@@ -3330,6 +3336,7 @@ reyna-bot
 rezdarservan
 ribfish-bot
 richmondonbot
+rictuschess
 rigorousmoron
 rilke1999
 rinestro
@@ -3444,6 +3451,7 @@ saitek_renaissance
 sakunia
 saleybot
 salfachessone
+salmaandpeter
 salmonchess9
 saltettorrfisk
 salvajuega
@@ -4545,11 +4553,15 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-engine_404
-hordecasualbot
-nilsfish
-friedchess-bot
-oulipawn
-rictuschess
-ai-archer
-salmaandpeter
+ogd_bot
+nimbus-engine
+instant500elo
+quirkafleeg-zx128k
+evilsmooch
+chessebot
+kilochess16
+l1nc3
+quirky2000
+canopychess
+cordmass
+fivedollarmcu
