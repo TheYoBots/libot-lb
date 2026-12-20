@@ -725,6 +725,7 @@ calvin_bot
 camel_bot
 canary_colinbot
 cannotcheckmateme
+canopychess
 capabot
 capitolbot
 caprastar
@@ -861,6 +862,7 @@ chesschipbot
 chesscorpus-org
 chesscraftbot
 chessdotcpp
+chessebot
 chesseftal
 chessemkabot
 chessenginefairysf
@@ -1008,6 +1010,7 @@ cool_boy_bot
 coolman2021
 coolperson_bot1
 coralinebot
+cordmass
 coronamalware
 corr_sunfish
 correspondencebot
@@ -1385,6 +1388,7 @@ evernow
 evevtuber
 evg3n413429
 evilfreak
+evilsmooch
 evolve_bot
 ew-bot
 ewhgdvjeafd
@@ -1480,6 +1484,7 @@ fishstock10
 fishstockwr
 fisk_bot
 fissureengine
+fivedollarmcu
 fivejoyouspandas
 fjord443
 fjui2
@@ -1918,6 +1923,7 @@ indibot
 indusdragon
 infarchess_bot
 inflames1996
+instant500elo
 instantmover3000
 instinct_v4
 integralbot
@@ -2118,6 +2124,7 @@ kid_ch3ssmast3r
 kidobot2911
 kidoffchess
 killerstapler420bot
+kilochess16
 kimchi_bot
 kimchiengine
 king-forward-bot
@@ -2203,6 +2210,7 @@ kylel4266_test
 kyreds_pet
 kysokochage17
 kysoplayscrazyhouse
+l1nc3
 l_47
 l_taurus_l
 la5v2
@@ -2836,6 +2844,7 @@ nilatacbot
 nilesrogoff_chessbot
 nilsfish
 nimbochromis
+nimbus-engine
 nimfish
 nimsilubot
 nine8765432one
@@ -2917,6 +2926,7 @@ officalshadowbot
 official_bot
 ofish
 ofish-fast
+ogd_bot
 ohnibot
 ojdaw
 ojdaw1
@@ -3234,8 +3244,10 @@ quickliquid
 quintbot
 quintiumbotaccount
 quirkafleeg-pc
+quirkafleeg-zx128k
 quirkafleeg-zx48k
 quirkafleeg-zxnext
+quirky2000
 quokkabot
 quros
 qwerty_01bot_01
@@ -4553,15 +4565,10 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-ogd_bot
-nimbus-engine
-instant500elo
-quirkafleeg-zx128k
-evilsmooch
-chessebot
-kilochess16
-l1nc3
-quirky2000
-canopychess
-cordmass
-fivedollarmcu
+miguel676869
+boudiccazero
+museoccho
+chromatiquebot
+anirudh-rao
+subnorchess
+miguelv2_bot

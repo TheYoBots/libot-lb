@@ -19,7 +19,7 @@ Rank|Bot|Rating
 #17|@Aethon-AEC4|2782
 #18|@PlatinumBOT|2756
 #19|@Magicianrobot|2740
-#20|@pawn_git|2717
+#20|@pawn_git|2719
 #21|@Moment-That-Inspires|2705
 #22|@Styx-Chess|2656
 #23|@H-Zero|2650
@@ -176,7 +176,7 @@ Rank|Bot|Rating
 #174|@zeekat|2004
 #175|@honzovy-sachy|2002
 #176|@TESTBOT23|2000
-#177|@GarboBot|1996
+#177|@GarboBot|1997
 #178|@suniferia|1996
 #179|@maia3-79m_2000|1993
 #180|@Zer0_Tw0|1992
@@ -368,7 +368,7 @@ Rank|Bot|Rating
 #366|@LeelaNice|1520
 #367|@eubos|1518
 #368|@MistakeBOT|1515
-#369|@puisne|1514
+#369|@puisne|1509
 #370|@FelixLeonidovich|1505
 #371|@Chen_BOT|1500
 #372|@kylel4266_test|1500
