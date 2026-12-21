@@ -1,8 +1,8 @@
 Rank|Bot|Rating
 ---|---|---
 #1|@MEGA-NOOB-BOT|2266
-#2|@MDBOT|2258
-#3|@McDonalds1955|2255
+#2|@MDBOT|2264
+#3|@McDonalds1955|2241
 #4|@colinbot|2223
 #5|@RaspFish|2176
 #6|@DarkOnBot|2173
@@ -12,7 +12,7 @@ Rank|Bot|Rating
 #10|@OpeningsBot|1872
 #11|@JongsungKim|1826
 #12|@Martuni|1801
-#13|@Subject_Ayanokoji|1788
+#13|@Subject_Ayanokoji|1796
 #14|@Bottios|1418
 #15|@BubbleBot2|1363
 #16|@DavidsGuterBot|1203

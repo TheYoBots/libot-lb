@@ -87,7 +87,7 @@ Rank|Bot|Rating
 #85|@MDBOT|2211
 #86|@Zer0_Tw0|2210
 #87|@c-t-r-l|2207
-#88|@yumei_1|2204
+#88|@yumei_1|2202
 #89|@AIAlphaAI|2200
 #90|@Berserk12-X|2200
 #91|@CherryFish_Bot|2200
@@ -105,7 +105,7 @@ Rank|Bot|Rating
 #103|@HuxZero|2176
 #104|@AnUtterlyKarBot|2174
 #105|@RockingSuperstars|2169
-#106|@colinbot|2165
+#106|@colinbot|2166
 #107|@knight_128|2144
 #108|@Kizburb|2126
 #109|@mc-king-098|2124

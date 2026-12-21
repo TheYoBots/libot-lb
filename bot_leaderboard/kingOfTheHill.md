@@ -2,7 +2,7 @@ Rank|Bot|Rating
 ---|---|---
 #1|@MEGA-NOOB-BOT|2349
 #2|@RaspFish|2229
-#3|@McDonalds1955|2205
+#3|@McDonalds1955|2213
 #4|@DarkOnBot|2171
 #5|@FairyTailRegimeBot|2104
 #6|@MrCoachBot|2104

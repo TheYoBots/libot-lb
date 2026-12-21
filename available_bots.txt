@@ -165,6 +165,7 @@ angela_ce
 angela_eng
 angryofficepanda
 anindiananand
+anirudh-rao
 anmols99
 anna-bot
 annie_archy
@@ -640,6 +641,7 @@ botxx
 botyon
 botyuliirma
 botzer
+boudiccazero
 bourbonbot
 bozqurdlar_official
 brabemachess-bot
@@ -930,6 +932,7 @@ chmod-bot
 chokefish
 chompbot
 christophercolomb
+chromatiquebot
 chronicgambler
 chronotoby
 chrusty
@@ -2630,6 +2633,8 @@ middlegame_engine
 midnightbot
 midnyght
 miffkedbot
+miguel676869
+miguelv2_bot
 mihansolo
 mikec666
 mikhailtal_ai
@@ -2734,6 +2739,7 @@ muonbot
 muralwingsbot
 murbitgambit
 musashi-thebot
+museoccho
 mustafayilmazbot
 mustaley
 mutlubotbetaaccount
@@ -3857,6 +3863,7 @@ sub_bot
 subgoal_chess
 subject_ayanokoji
 subnorbot
+subnorchess
 succulent-bot
 sudo12345
 sudobot_chess
@@ -4565,10 +4572,12 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-miguel676869
-boudiccazero
-museoccho
-chromatiquebot
-anirudh-rao
-subnorchess
-miguelv2_bot
+saherator
+ck-nnue
+unicorn_attacker
+tomasdfgh
+buddyone-a1
+calvinbot9000
+jepafish
+nightjarengine
+traductus_chess_bot
