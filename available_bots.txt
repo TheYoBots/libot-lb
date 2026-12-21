@@ -675,6 +675,7 @@ bstaf
 bstaf2
 bstba
 bubblebot2
+buddyone-a1
 buddyone-v4
 budgetsnorkel
 buffer_overflow
@@ -724,6 +725,7 @@ calico1
 calliopean_account
 callmecool
 calvin_bot
+calvinbot9000
 camel_bot
 canary_colinbot
 cannotcheckmateme
@@ -943,6 +945,7 @@ ciberchessai
 cimille
 cinder-bot
 cizme
+ck-nnue
 cl4ddy
 classic_bot-v2
 classical-leela
@@ -2006,6 +2009,7 @@ jemangedespieces
 jembok
 jence
 jenniferx
+jepafish
 jeremybot
 jessethefluffydoge
 jest-bot
@@ -2837,6 +2841,7 @@ nicoccino
 nie_bot
 nienishiengine
 nightfall_dev
+nightjarengine
 nightruin
 nightstarfox
 nightybot
@@ -3461,6 +3466,7 @@ sacrificialsage
 safal027_bot
 safila
 safrad-3
+saherator
 sahss_3001
 sai_srihith
 saintengine
@@ -4119,6 +4125,7 @@ toluene1140
 toluene1140_experime
 tomabbot
 tomahawkbot
+tomasdfgh
 tombot1234
 tomewyrm
 tomlesspit
@@ -4143,6 +4150,7 @@ totseung
 toxic_bot
 tracer_bot
 tradebot
+traductus_chess_bot
 trainer-bot
 trainingbot0
 trainingbuddy
@@ -4239,6 +4247,7 @@ unbornbot
 uncrownedclown
 undisstoppablebot
 unhappydefender
+unicorn_attacker
 unifiedchess-bot
 unimark
 unknownstockfish
@@ -4572,12 +4581,9 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-saherator
-ck-nnue
-unicorn_attacker
-tomasdfgh
-buddyone-a1
-calvinbot9000
-jepafish
-nightjarengine
-traductus_chess_bot
+iris-engine
+jess-hyperbullet
+kilochess256
+chuk_of_riga
+anisharkatbot
+philidra

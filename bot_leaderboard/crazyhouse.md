@@ -1,11 +1,11 @@
 Rank|Bot|Rating
 ---|---|---
-#1|@MEGA-NOOB-BOT|2418
+#1|@MEGA-NOOB-BOT|2436
 #2|@Lili-ai|2354
-#3|@MDBOT|2346
-#4|@McDonalds1955|2342
+#3|@MDBOT|2338
+#4|@McDonalds1955|2324
 #5|@DarkOnBot|2320
-#6|@colinbot|2203
+#6|@colinbot|2199
 #7|@chess_set_manager|2015
 #8|@FairyTailRegimeBot|1951
 #9|@MrCoachBot|1933
