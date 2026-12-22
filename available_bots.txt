@@ -1482,6 +1482,7 @@ firetorchv2
 firstrobot
 fischer_bench
 fischer_bot
+fischerbot1972
 fischerrosenwald1956
 fish-engine
 fishadmiral
@@ -3014,6 +3015,7 @@ oxigem
 oxybullet
 oxydanbot
 oxygenospro
+oyasumuse
 ozibot
 ozinatorbot
 p-chessbot
@@ -3407,6 +3409,7 @@ romobot
 ronaldduckbot
 ronideniz
 rookchessbot
+rookeryengine
 rookiemaia
 rookierobot
 rookrusty
@@ -3606,6 +3609,7 @@ shumilovleela
 sicilianviper
 sidonia-chessengine
 sieu_cap_vip_pro_bot
+sigmanano
 silasly
 silitho
 sillybot
@@ -4075,6 +4079,7 @@ theshadowengine
 thesilentthundergod
 thesophomore1902
 thesystem_bot
+thetagen6
 thethanosbot
 theultimatechzb
 theunforgivingbot
@@ -4280,6 +4285,7 @@ vadbot
 vala-bot
 valhalla-bot
 valiantbot
+valkyrieengine
 vamos_caballeros
 vanguardfr
 vanguardopen
@@ -4381,6 +4387,7 @@ wandererofchess
 wannalearnbot
 ward64-alpha
 wardnbot
+warriorbot
 waspbot
 waspbot2023
 wasternew
@@ -4410,6 +4417,7 @@ weyyyyyyyyyyyyyyyyyy
 whale_1
 whatsanikitosikhuh
 whispermate
+whiteblood-bot
 whitewidowbot
 why_this_bot_exists
 whychess-bot
@@ -4587,11 +4595,16 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-thetagen6
-warriorbot
-oyasumuse
-whiteblood-bot
-sigmanano
-fischerbot1972
-rookeryengine
-valkyrieengine
+cascade-ai
+copiapoa_bot
+developedkingbot
+xerachessai
+karpsen
+xmasbot
+ihsan-bot
+ircaemnsu
+b0ldpilot
+petrosicle
+pyromantal
+nimbuspl
+bluntnblundermeister
