@@ -5,7 +5,7 @@ Rank|Bot|Rating
 #3|@MDBOT|2338
 #4|@McDonalds1955|2324
 #5|@DarkOnBot|2320
-#6|@colinbot|2199
+#6|@colinbot|2203
 #7|@chess_set_manager|2015
 #8|@FairyTailRegimeBot|1951
 #9|@MrCoachBot|1933

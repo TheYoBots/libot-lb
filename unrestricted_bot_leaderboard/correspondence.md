@@ -6,14 +6,14 @@ Rank|Bot|Rating
 #4|@CuteBot|3191
 #5|@pawny_bot|3113
 #6|@SAISRANKARTHIK_7|3071
-#7|@Ojdaw1|3061
+#7|@Ojdaw1|3069
 #8|@pirates1|3051
 #9|@djxjdjzzc_BOT|3049
 #10|@SleepyCPU|3020
 #11|@KestrelStrike|3004
 #12|@RockingSuperstars|3003
 #13|@AnoshaBot|3000
-#14|@fibonachi|2985
+#14|@fibonachi|2986
 #15|@Grzechu86|2852
 #16|@RandomKerbal|2816
 #17|@Aethon-AEC4|2782

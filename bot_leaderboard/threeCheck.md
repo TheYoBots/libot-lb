@@ -11,7 +11,7 @@ Rank|Bot|Rating
 #9|@chess_set_manager|2130
 #10|@OpeningsBot|1872
 #11|@JongsungKim|1825
-#12|@Subject_Ayanokoji|1807
+#12|@Subject_Ayanokoji|1808
 #13|@Martuni|1801
 #14|@Bottios|1423
 #15|@BubbleBot2|1363

@@ -7,7 +7,7 @@ Rank|Bot|Rating
 #5|@McDonalds1955|2211
 #6|@MDBOT|2196
 #7|@Lili-ai|2194
-#8|@colinbot|2166
+#8|@colinbot|2167
 #9|@chess_set_manager|1978
 #10|@OpeningsBot|1609
 #11|@BubbleBot2|1281

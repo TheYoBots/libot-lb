@@ -146,7 +146,7 @@ Rank|Bot|Rating
 #144|@Storm_Shadow2012|1817
 #145|@Chesz_Art|1815
 #146|@ElFinsBoT|1808
-#147|@Subject_Ayanokoji|1807
+#147|@Subject_Ayanokoji|1808
 #148|@Martuni|1801
 #149|@JemBok|1795
 #150|@pussaW|1785
@@ -208,12 +208,12 @@ Rank|Bot|Rating
 #206|@MeezKool|1438
 #207|@Nobody11892|1434
 #208|@TheWeakestBot|1431
-#209|@Groot123456|1429
-#210|@BKriviBOT|1427
-#211|@Bottios|1423
-#212|@Kyle_0111|1421
-#213|@azdad|1420
-#214|@BattleBornThe1st|1415
+#209|@BKriviBOT|1427
+#210|@Bottios|1423
+#211|@Kyle_0111|1421
+#212|@azdad|1420
+#213|@BattleBornThe1st|1415
+#214|@Groot123456|1414
 #215|@Peaceful4Life|1412
 #216|@Blazum|1398
 #217|@Nithin-das|1397

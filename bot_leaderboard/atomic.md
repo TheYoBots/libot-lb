@@ -2,15 +2,15 @@ Rank|Bot|Rating
 ---|---|---
 #1|@MEGA-NOOB-BOT|2396
 #2|@chessbot2880|2342
-#3|@Belzedarian|2281
+#3|@Belzedarian|2272
 #4|@DarkOnBot|2261
-#5|@McDonalds1955|2250
+#5|@McDonalds1955|2257
 #6|@MDBOT|2243
 #7|@MrCoachBot|2236
 #8|@ToromBot|2227
 #9|@RaspFish|2192
 #10|@FairyTailRegimeBot|2187
-#11|@colinbot|2102
+#11|@colinbot|2106
 #12|@chess_set_manager|1957
 #13|@OpeningsBot|1621
 #14|@JongsungKim|1617
@@ -19,4 +19,4 @@ Rank|Bot|Rating
 #17|@Bottios|1321
 #18|@pawnrobot|1146
 #19|@Trident-bot|1034
-#20|@BubbleBot2|918
+#20|@BubbleBot2|915

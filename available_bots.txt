@@ -166,6 +166,7 @@ angela_eng
 angryofficepanda
 anindiananand
 anirudh-rao
+anisharkatbot
 anmols99
 anna-bot
 annie_archy
@@ -940,6 +941,7 @@ chronotoby
 chrusty
 chrysogenum
 chuckmate_bot
+chuk_of_riga
 chunguszero
 ciberchessai
 cimille
@@ -1948,6 +1950,7 @@ iplayonlyrandom
 iprimese-bot
 iran_f72
 irinaengine
+iris-engine
 ironbishop_bot
 ironbot
 ironfang
@@ -2011,6 +2014,7 @@ jence
 jenniferx
 jepafish
 jeremybot
+jess-hyperbullet
 jessethefluffydoge
 jest-bot
 jester7777
@@ -2132,6 +2136,7 @@ kidobot2911
 kidoffchess
 killerstapler420bot
 kilochess16
+kilochess256
 kimchi_bot
 kimchiengine
 king-forward-bot
@@ -3080,6 +3085,7 @@ phamhoangbaoaa
 phanxuanhuy1972
 phess
 philidor-142m
+philidra
 philiengine
 phoenix-the-bot
 phoenix3-1
@@ -4581,9 +4587,11 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-iris-engine
-jess-hyperbullet
-kilochess256
-chuk_of_riga
-anisharkatbot
-philidra
+thetagen6
+warriorbot
+oyasumuse
+whiteblood-bot
+sigmanano
+fischerbot1972
+rookeryengine
+valkyrieengine

@@ -40,8 +40,8 @@ Rank|Bot|Rating
 #38|@MEGA-NOOB-BOT|2436
 #39|@bot1e|2422
 #40|@Bot1nokk|2422
-#41|@yumei_1|2409
-#42|@SF_Bot1nok|2408
+#41|@SF_Bot1nok|2408
+#42|@yumei_1|2399
 #43|@YoBot_v2|2394
 #44|@CloudBOT|2393
 #45|@NienishiEngine|2392
@@ -82,11 +82,11 @@ Rank|Bot|Rating
 #80|@ElPeonElectrico|2228
 #81|@Coolman2021|2219
 #82|@BattleBornThe4th|2204
-#83|@xiang-qi|2203
-#84|@Magicianrobot|2200
-#85|@MyNameIsWhatLOL|2200
-#86|@Zer0_Tw0|2200
-#87|@colinbot|2199
+#83|@colinbot|2203
+#84|@xiang-qi|2203
+#85|@Magicianrobot|2200
+#86|@MyNameIsWhatLOL|2200
+#87|@Zer0_Tw0|2200
 #88|@UltronBot|2197
 #89|@Viet-BOT|2185
 #90|@lightspeed_bot|2177

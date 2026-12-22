@@ -11,11 +11,11 @@ Rank|Bot|Rating
 #9|@MEGA-NOOB-BOT|2499
 #10|@SuperGame5|2450
 #11|@chess_set_manager|2446
-#12|@NilatacBot|2310
+#12|@NilatacBot|2308
 #13|@anti-bot|2241
 #14|@JongsungKim|2184
 #15|@OpeningsBot|2098
-#16|@CatNail|2004
+#16|@CatNail|1999
 #17|@Bottios|1991
 #18|@pawnrobot|1607
 #19|@StockfishLowDepth|1476
