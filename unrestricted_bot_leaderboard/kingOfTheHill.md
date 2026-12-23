@@ -20,8 +20,8 @@ Rank|Bot|Rating
 #18|@AndromedaSX1|2344
 #19|@MEGA-NOOB-BOT|2344
 #20|@yumei_1|2326
-#21|@BattleBornThe5th|2323
-#22|@chessbot2880|2321
+#21|@chessbot2880|2324
+#22|@BattleBornThe5th|2323
 #23|@FayEFish|2321
 #24|@Sooraj_Kumar_P_S|2319
 #25|@Viet-AI|2317

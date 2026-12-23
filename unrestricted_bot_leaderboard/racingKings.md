@@ -83,10 +83,10 @@ Rank|Bot|Rating
 #81|@MrCoachBot|2217
 #82|@HerokuHasnotplay|2215
 #83|@DarkOnBot|2211
-#84|@McDonalds1955|2211
+#84|@McDonalds1955|2210
 #85|@Zer0_Tw0|2210
 #86|@c-t-r-l|2207
-#87|@yumei_1|2201
+#87|@yumei_1|2202
 #88|@AIAlphaAI|2200
 #89|@Berserk12-X|2200
 #90|@CherryFish_Bot|2200

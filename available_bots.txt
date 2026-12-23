@@ -308,6 +308,7 @@ azur_pr
 azusayumi
 azzbot
 b-the-bot
+b0ldpilot
 b0ngfish
 b0red_bot
 b0t5_ru13
@@ -476,6 +477,7 @@ blunderfishengine
 blundermind-01
 blundermind-m3
 blundernet_engine
+bluntnblundermeister
 bob_the_bot
 bobandi
 bobby-bot
@@ -744,6 +746,7 @@ carmin-bot
 carmin-brilliant
 carp_bot
 casanchess-nnue
+cascade-ai
 cassidychess-bot
 castlematestockfish
 catachess-cata2500
@@ -1017,6 +1020,7 @@ cookiecheesychess
 cool_boy_bot
 coolman2021
 coolperson_bot1
+copiapoa_bot
 coralinebot
 cordmass
 coronamalware
@@ -1170,6 +1174,7 @@ despacitobot
 destructeurbot
 dev_bot_goated
 devchessplayer-bot
+developedkingbot
 devilfish3030
 devilfishalpha
 devilfishbot
@@ -1906,6 +1911,7 @@ igotnoname
 igridzchessbot
 iguana_dev
 ihatecastling
+ihsan-bot
 ilcorvochess
 ilerdabot
 iliketolose69
@@ -1950,6 +1956,7 @@ ipk_mahaweli
 iplayonlyrandom
 iprimese-bot
 iran_f72
+ircaemnsu
 irinaengine
 iris-engine
 ironbishop_bot
@@ -2096,6 +2103,7 @@ karl-engine-v1
 karly64
 karpen-b
 karpov_bot
+karpsen
 kasabot
 kasparov_bot
 kasparovbot
@@ -2862,6 +2870,7 @@ nilesrogoff_chessbot
 nilsfish
 nimbochromis
 nimbus-engine
+nimbuspl
 nimfish
 nimsilubot
 nine8765432one
@@ -3082,6 +3091,7 @@ peterquillbot
 petersbot
 peterstestbot
 petrosian_bot
+petrosicle
 phalanx-xxv
 phamhoangbaoaa
 phanxuanhuy1972
@@ -3238,6 +3248,7 @@ pvice
 pvnode
 pychessbot
 pyglin
+pyromantal
 pythasaurus
 pzbot
 pzchessbot
@@ -4476,11 +4487,13 @@ xdmanbot
 xen-0
 xenog
 xentroniumbot
+xerachessai
 xerus_1
 xewali
 xiang-qi
 xidm
 xmas_dragon
+xmasbot
 xmetropolanxbanner
 xmtcore
 xod_fin
@@ -4595,16 +4608,7 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-cascade-ai
-copiapoa_bot
-developedkingbot
-xerachessai
-karpsen
-xmasbot
-ihsan-bot
-ircaemnsu
-b0ldpilot
-petrosicle
-pyromantal
-nimbuspl
-bluntnblundermeister
+ferritebot
+chessiq_bot
+autochessmaster
+peckmatebot

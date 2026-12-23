@@ -4,7 +4,7 @@ Rank|Bot|Rating
 #2|@FairyTailRegimeBot|2222
 #3|@MrCoachBot|2217
 #4|@DarkOnBot|2211
-#5|@McDonalds1955|2211
+#5|@McDonalds1955|2210
 #6|@RaspFish|2200
 #7|@MDBOT|2194
 #8|@colinbot|2168

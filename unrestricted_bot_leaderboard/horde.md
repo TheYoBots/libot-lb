@@ -20,7 +20,7 @@ Rank|Bot|Rating
 #18|@Leetomic|2506
 #19|@ReturnYou|2493
 #20|@c-t-r-l|2491
-#21|@MDBOT|2484
+#21|@MDBOT|2491
 #22|@FayEFish|2470
 #23|@Lili-ai|2454
 #24|@Kingzbot|2449
@@ -49,7 +49,7 @@ Rank|Bot|Rating
 #47|@ElPeonElectrico|2242
 #48|@beastie1|2231
 #49|@TacticalBot|2227
-#50|@chess_set_manager|2220
+#50|@chess_set_manager|2214
 #51|@calico1|2203
 #52|@UltronBot|2199
 #53|@GoblinAjedrezAI|2185
