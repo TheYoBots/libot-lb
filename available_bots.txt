@@ -966,6 +966,7 @@ cleoengine
 clessy-bot
 clever-girl2
 clj-bot
+clockwork-1
 clockworkengine
 clompdev
 cloud_bot
@@ -1513,6 +1514,7 @@ flawed_formula_test
 flaxen_uci
 flaying-rebel
 flip_boi_is_good_boi
+flipperstheseal
 flixbot
 flompiebot
 flounderbot
@@ -1730,6 +1732,7 @@ guineabot3compact
 guitarfish-engine
 gun-bot
 guofish
+gurtandmittens
 gyatsobot
 gymerduybach
 h-zero
@@ -2802,6 +2805,7 @@ narratingsince86
 nastmardov
 natbee_bot
 natesbot
+natsukibot
 natto-bot
 natural-disaster
 naughty-dottie
@@ -2878,6 +2882,7 @@ nimfish
 nimsilubot
 nine8765432one
 nineteenthcentury
+niobium_chessengine
 nirvanachessbot
 nishythebot
 nithin-das
@@ -3076,6 +3081,7 @@ peacemaker-0_0
 peach-bot
 peach-chess-bot
 peachfruit
+peanet0
 peckmatebot
 peebird
 pelanca
@@ -3161,6 +3167,7 @@ plisco-bot
 pliskengine
 plumboi
 plumbot
+pluslefts_bot
 podsni
 pogsauce624
 polarchessbot
@@ -3349,6 +3356,7 @@ reaper1bot
 recklessengine
 recontinue
 redbeantree
+redboostersbot
 redengine
 redhotbot
 redlight_07
@@ -3692,6 +3700,7 @@ sluicing
 slvov-bot
 slychessbot
 smallbrainpy
+smarmasar
 smartfellabot
 smartfellaplusbot
 smartieandyou
@@ -3876,6 +3885,7 @@ striker_bot
 stringbot
 stroberibot
 strongchessengine
+strongestuncertainty
 stronggoliath
 strongmagnuscarlsen
 strudlbot
@@ -3958,6 +3968,7 @@ syzygybrain_bot
 szachowymentorl996
 szuwar8716
 szymvra_bot
+t1n1
 t3000
 ta_2020_bot
 ta_alexopoulakia
@@ -4612,14 +4623,12 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-t1n1
-pluslefts_bot
-peanet0
-flipperstheseal
-strongestuncertainty
-smarmasar
-natsukibot
-niobium_chessengine
-gurtandmittens
-clockwork-1
-redboostersbot
+insjv-as
+scalperbot_001
+xalphachess
+cforge_aegis
+veragatanegrabot
+tarchessengine
+engine_leviathan
+mrada6
+tongtongtongsahur

@@ -71,7 +71,7 @@ Rank|Bot|Rating
 #69|@Bot1nokk|2251
 #70|@relevantproblem|2251
 #71|@SF_Bot1nok|2251
-#72|@MEGA-NOOB-BOT|2250
+#72|@MEGA-NOOB-BOT|2247
 #73|@GodelEscherBot|2244
 #74|@ReturnYou|2234
 #75|@abdcebot|2233
@@ -79,14 +79,14 @@ Rank|Bot|Rating
 #77|@ResoluteBot|2225
 #78|@XXIstCentury|2225
 #79|@Resolved-Bot|2223
-#80|@MrCoachBot|2217
-#81|@FairyTailRegimeBot|2216
+#80|@MrCoachBot|2216
+#81|@FairyTailRegimeBot|2215
 #82|@HerokuHasnotplay|2215
 #83|@DarkOnBot|2211
-#84|@McDonalds1955|2210
-#85|@Zer0_Tw0|2210
+#84|@Zer0_Tw0|2210
+#85|@McDonalds1955|2209
 #86|@c-t-r-l|2207
-#87|@yumei_1|2203
+#87|@yumei_1|2206
 #88|@AIAlphaAI|2200
 #89|@Berserk12-X|2200
 #90|@CherryFish_Bot|2200
@@ -96,7 +96,7 @@ Rank|Bot|Rating
 #94|@OlympusCz|2200
 #95|@RaspFish|2200
 #96|@Trainspotter|2200
-#97|@MDBOT|2196
+#97|@MDBOT|2197
 #98|@SuperGame5|2196
 #99|@RacingKingsBot_1|2195
 #100|@Lili-ai|2194
@@ -104,8 +104,8 @@ Rank|Bot|Rating
 #102|@Johnsun|2181
 #103|@HuxZero|2176
 #104|@AnUtterlyKarBot|2174
-#105|@RockingSuperstars|2169
-#106|@colinbot|2168
+#105|@colinbot|2169
+#106|@RockingSuperstars|2169
 #107|@knight_128|2144
 #108|@Kizburb|2126
 #109|@mc-king-098|2124
@@ -124,7 +124,7 @@ Rank|Bot|Rating
 #122|@Crepusculum|2036
 #123|@EstmileBot|2018
 #124|@OSaurus|2001
-#125|@chess_set_manager|1985
+#125|@chess_set_manager|1987
 #126|@Less_of_a_threat|1979
 #127|@BGSBot|1969
 #128|@Yemmi-Yemmi|1964
