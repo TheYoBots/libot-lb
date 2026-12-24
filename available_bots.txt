@@ -287,6 +287,7 @@ attackking_bot
 atwell-chess-bot
 aureliuszero
 austerlitzengine
+autochessmaster
 autodidaxis
 autokillerzero
 automachess
@@ -886,6 +887,7 @@ chessharmon
 chesshunterbot
 chesshyperbot
 chesshyperdragon
+chessiq_bot
 chessiter666_bot
 chessiverse_ethan
 chessiverse_luc
@@ -1464,6 +1466,7 @@ fender_bender
 fenich
 fenrir-bot
 fenrirbot
+ferritebot
 fetacompli
 fiasco-bot
 fib0t
@@ -3073,6 +3076,7 @@ peacemaker-0_0
 peach-bot
 peach-chess-bot
 peachfruit
+peckmatebot
 peebird
 pelanca
 pelanca_v2
@@ -4608,7 +4612,14 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-ferritebot
-chessiq_bot
-autochessmaster
-peckmatebot
+t1n1
+pluslefts_bot
+peanet0
+flipperstheseal
+strongestuncertainty
+smarmasar
+natsukibot
+niobium_chessengine
+gurtandmittens
+clockwork-1
+redboostersbot
