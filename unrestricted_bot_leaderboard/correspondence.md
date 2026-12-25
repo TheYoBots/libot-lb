@@ -1,9 +1,9 @@
 Rank|Bot|Rating
 ---|---|---
 #1|@wyxx210704_bot|3461
-#2|@BlueMoonBot|3303
+#2|@BlueMoonBot|3302
 #3|@HefeiSanyou|3282
-#4|@aegis-chess-engine|3239
+#4|@aegis-chess-engine|3268
 #5|@CuteBot|3191
 #6|@pawny_bot|3113
 #7|@Ojdaw1|3079

@@ -3564,6 +3564,7 @@ sdsfaa
 sea_leopard
 seabassengine
 seaborg1
+seeal
 seechessbot
 seedchess
 seer-dev
@@ -4473,6 +4474,7 @@ withgmstudy
 wittenbergadmin
 wizard_bot
 wizfishv1
+wkmk11
 wmatt
 wmwmmmwmwmmmwmwmwmmw
 wojtmic-bot
@@ -4632,5 +4634,14 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-wkmk11
-seeal
+hypersion
+vnamebotv1
+laoch-vi
+rule-bot
+chessnet-10m
+ascendedbot
+eliacomputer
+simulfish
+rachiep
+tcb_bot
+rastahippo
