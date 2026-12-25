@@ -96,7 +96,7 @@ Rank|Bot|Rating
 #94|@OlympusCz|2200
 #95|@RaspFish|2200
 #96|@Trainspotter|2200
-#97|@MDBOT|2197
+#97|@MDBOT|2198
 #98|@SuperGame5|2196
 #99|@RacingKingsBot_1|2195
 #100|@Lili-ai|2194

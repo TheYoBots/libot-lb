@@ -784,6 +784,7 @@ ceraf
 cerberus_bot
 cerebellumoriginal
 cesium119
+cforge_aegis
 cgetacticmode
 cgtbot
 ch4rl3s
@@ -1362,6 +1363,7 @@ enduring_leela
 energyofbeingbot
 engasaad-bot
 engine_404
+engine_leviathan
 enginearg
 enginefromscratch
 enginehighlvl
@@ -1944,6 +1946,7 @@ indibot
 indusdragon
 infarchess_bot
 inflames1996
+insjv-as
 instant500elo
 instantmover3000
 instinct_v4
@@ -2736,6 +2739,7 @@ mr_chess_berserk
 mr_cook
 mr_ro-bot
 mr_sandbar
+mrada6
 mrbeaubeauthebot
 mrbothacker
 mrburnto4kill
@@ -3546,6 +3550,7 @@ saxtonengine
 sbnovella
 sc0pe-ma3str0
 scalaqueen
+scalperbot_001
 schach-knecht
 schachprog
 schnecken_bot
@@ -3987,6 +3992,7 @@ talosbot
 tandavbot
 tapobot
 tappobot
+tarchessengine
 taske-eman
 tasmanrevenge
 taubertdietaubejs
@@ -4166,6 +4172,7 @@ tomasdfgh
 tombot1234
 tomewyrm
 tomlesspit
+tongtongtongsahur
 tonyengine
 too_ez4me
 toodfish
@@ -4338,6 +4345,7 @@ veloct_base
 velvet-engine
 venujasbt_2008
 venusleela
+veragatanegrabot
 veronika33_cze
 very-good-chess-bot
 verylowsodium-bot
@@ -4494,6 +4502,7 @@ wustite
 wyxx210704_bot
 x2-itl
 xadreco
+xalphachess
 xbbjp
 xbot_team-x
 xchessay
@@ -4623,12 +4632,5 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-insjv-as
-scalperbot_001
-xalphachess
-cforge_aegis
-veragatanegrabot
-tarchessengine
-engine_leviathan
-mrada6
-tongtongtongsahur
+wkmk11
+seeal

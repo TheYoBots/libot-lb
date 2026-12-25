@@ -2,9 +2,9 @@ Rank|Bot|Rating
 ---|---|---
 #1|@MEGA-NOOB-BOT|2374
 #2|@chessbot2880|2341
-#3|@Belzedarian|2309
+#3|@Belzedarian|2311
 #4|@MDBOT|2260
-#5|@McDonalds1955|2218
+#5|@McDonalds1955|2220
 #6|@MrCoachBot|2218
 #7|@ToromBot|2217
 #8|@FairyTailRegimeBot|2210
@@ -20,4 +20,4 @@ Rank|Bot|Rating
 #18|@pawnrobot|1153
 #19|@Trident-bot|1042
 #20|@BubbleBot2|925
-#21|@Subject_Ayanokoji|715
+#21|@Subject_Ayanokoji|706

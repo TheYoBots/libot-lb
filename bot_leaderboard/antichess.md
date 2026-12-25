@@ -1,9 +1,9 @@
 Rank|Bot|Rating
 ---|---|---
 #1|@ToromBot|2940
-#2|@RaspFish|2809
+#2|@RaspFish|2814
 #3|@MDBOT|2728
-#4|@McDonalds1955|2710
+#4|@McDonalds1955|2713
 #5|@DarkOnBot|2677
 #6|@FairyTailRegimeBot|2620
 #7|@MrCoachBot|2585
@@ -11,12 +11,12 @@ Rank|Bot|Rating
 #9|@MEGA-NOOB-BOT|2519
 #10|@SuperGame5|2450
 #11|@chess_set_manager|2443
-#12|@NilatacBot|2312
+#12|@NilatacBot|2305
 #13|@anti-bot|2252
 #14|@JongsungKim|2202
 #15|@OpeningsBot|2103
 #16|@Martuni|2082
-#17|@CatNail|2027
+#17|@CatNail|2023
 #18|@Bottios|1985
 #19|@pawnrobot|1612
 #20|@StockfishLowDepth|1476

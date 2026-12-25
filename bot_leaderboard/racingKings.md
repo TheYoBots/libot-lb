@@ -7,7 +7,7 @@ Rank|Bot|Rating
 #5|@McDonalds1955|2209
 #6|@yumei_1|2206
 #7|@RaspFish|2200
-#8|@MDBOT|2197
+#8|@MDBOT|2198
 #9|@colinbot|2169
 #10|@chess_set_manager|1987
 #11|@OpeningsBot|1609
