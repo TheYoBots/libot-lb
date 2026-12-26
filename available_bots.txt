@@ -255,6 +255,7 @@ arvyy_bot
 arya1392dr-bot
 asaadbot
 asalfish_15
+ascendedbot
 asdfbot2
 ashasevidence
 ashnostromo
@@ -908,6 +909,7 @@ chessmind_bot
 chessmindbot
 chessmindbots
 chessmode-go
+chessnet-10m
 chessneuralnetwork
 chessnoobcomp
 chessopenerbot
@@ -1311,6 +1313,7 @@ electricboy6-bot
 elephantgambitengine
 elexunix_chess_bot
 elfinsbot
+eliacomputer
 elite-bot
 elite_engine
 eliteay17_aichess
@@ -1886,6 +1889,7 @@ hyperdalix
 hyperlitikbot
 hyperopic
 hyperphoenix21
+hypersion
 hysharp
 hyyyyyyyyyyiiiii
 hyzero
@@ -2256,6 +2260,7 @@ lamprook
 lancelbot
 lantern_bot
 lantern_version01
+laoch-vi
 lapischesszero
 laquaisha
 larpfish
@@ -3303,6 +3308,7 @@ r-o-b-o-t
 r0bspierre
 r4033
 rablitz-test
+rachiep
 rachl1
 racingkingsbot_1
 racingkingskingsbot
@@ -3332,6 +3338,7 @@ rapidplayero
 rascal1
 raspberryisfishy
 raspfish
+rastahippo
 ratkingbot
 ratsu-bot
 raubfish_me262
@@ -3473,6 +3480,7 @@ rudim-bot
 rudolph-bot
 ruka-chess
 rukhbot
+rule-bot
 rusnikeeai
 rust-bot
 rust-engine
@@ -3661,6 +3669,7 @@ simplereval
 simplestbotever
 simplexitor
 simplyturtle
+simulfish
 singularity-alpha
 sipsonsamsonbot
 sirius_bot
@@ -4000,6 +4009,7 @@ taubertdietaubejs
 taudambot
 tazo-tush
 tbhonbot
+tcb_bot
 tchessbot
 team_bot_08512
 teamblackknightchess
@@ -4384,6 +4394,7 @@ vividmind
 vixen_is_very_cool
 vlad_777_0
 vladeabot
+vnamebotv1
 vodkabot
 void_bot
 voidbot
@@ -4634,14 +4645,8 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-hypersion
-vnamebotv1
-laoch-vi
-rule-bot
-chessnet-10m
-ascendedbot
-eliacomputer
-simulfish
-rachiep
-tcb_bot
-rastahippo
+arniememorialbot
+nhm-bot
+checkmatev2
+fischerzeroengine
+brs-nano

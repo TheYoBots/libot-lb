@@ -3,10 +3,10 @@ Rank|Bot|Rating
 #1|@yumei_1|2557
 #2|@RaspFish|2450
 #3|@MEGA-NOOB-BOT|2401
-#4|@MDBOT|2365
+#4|@MDBOT|2370
 #5|@DarkOnBot|2320
-#6|@McDonalds1955|2264
-#7|@colinbot|2202
+#6|@McDonalds1955|2258
+#7|@colinbot|2201
 #8|@chess_set_manager|2002
 #9|@FairyTailRegimeBot|1942
 #10|@MrCoachBot|1938

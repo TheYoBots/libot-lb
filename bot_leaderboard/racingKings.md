@@ -3,9 +3,9 @@ Rank|Bot|Rating
 #1|@MEGA-NOOB-BOT|2250
 #2|@MrCoachBot|2216
 #3|@FairyTailRegimeBot|2215
-#4|@DarkOnBot|2211
-#5|@yumei_1|2210
-#6|@McDonalds1955|2209
+#4|@yumei_1|2213
+#5|@DarkOnBot|2211
+#6|@McDonalds1955|2211
 #7|@RaspFish|2200
 #8|@MDBOT|2196
 #9|@colinbot|2169
