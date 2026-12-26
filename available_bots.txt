@@ -241,6 +241,7 @@ arkchessbot
 arkheliachess
 arkiplayschess
 armageddon-fish
+arniememorialbot
 arny_bot
 aromik_s_bot
 arroccobot
@@ -671,6 +672,7 @@ britbot
 briton
 bromiumai
 brosubot
+brs-nano
 bruceleela
 brutestrength
 bryan_12345
@@ -809,6 +811,7 @@ checkmate-ai
 checkmate-engine
 checkmate10101010
 checkmatego-bot
+checkmatev2
 checkmatex1
 checkmatian228
 checkmmate2014
@@ -1498,6 +1501,7 @@ fischer_bench
 fischer_bot
 fischerbot1972
 fischerrosenwald1956
+fischerzeroengine
 fish-engine
 fishadmiral
 fishfingersmcgee
@@ -2858,6 +2862,7 @@ next_uzbek
 nexuschess1
 nezh-bot
 nezuko_chess
+nhm-bot
 nibblebot
 nibbleknight
 nicarao_chess
@@ -4645,8 +4650,8 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-arniememorialbot
-nhm-bot
-checkmatev2
-fischerzeroengine
-brs-nano
+masterlegnad1111
+seirawan-system-bot
+mirnavbot
+evilmittensbot
+groundfish
