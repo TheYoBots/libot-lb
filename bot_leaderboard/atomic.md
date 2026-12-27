@@ -11,8 +11,8 @@ Rank|Bot|Rating
 #9|@RaspFish|2160
 #10|@colinbot|2108
 #11|@chess_set_manager|1952
-#12|@JongsungKim|1620
-#13|@OpeningsBot|1611
+#12|@OpeningsBot|1621
+#13|@JongsungKim|1611
 #14|@Martuni|1597
 #15|@StockfishLowDepth|1495
 #16|@To299d|1453

@@ -281,11 +281,11 @@ Rank|Bot|Rating
 #279|@FrozenRook|1626
 #280|@malpamat|1626
 #281|@Hrant_Petrosyan_BOT|1624
-#282|@JongsungKim|1620
+#282|@OpeningsBot|1621
 #283|@MistakeBOT|1620
 #284|@Bobby_Fishcer_Bot|1615
 #285|@Stockfish-MEDIUM|1614
-#286|@OpeningsBot|1611
+#286|@JongsungKim|1611
 #287|@NoTallkOnlyGames|1610
 #288|@ahmet-botahmet|1607
 #289|@Challengeme2anything|1605
@@ -403,7 +403,7 @@ Rank|Bot|Rating
 #401|@clrsrc_lc0|1168
 #402|@Jaymombot|1166
 #403|@SipsonsamsonBOT|1161
-#404|@Groot123456|1153
+#404|@Groot123456|1152
 #405|@escarbo|1138
 #406|@Happy_One|1138
 #407|@genesis1bot|1135

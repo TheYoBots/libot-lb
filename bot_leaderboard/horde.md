@@ -1,6 +1,6 @@
 Rank|Bot|Rating
 ---|---|---
-#1|@RaspFish|2677
+#1|@RaspFish|2636
 #2|@MDBOT|2485
 #3|@McDonalds1955|2425
 #4|@colinbot|2292

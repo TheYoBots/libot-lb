@@ -10,7 +10,7 @@ Rank|Bot|Rating
 #8|@Magicianrobot|2741
 #9|@FireFishBOT|2726
 #10|@PepsiForAll|2699
-#11|@RaspFish|2677
+#11|@RaspFish|2636
 #12|@bot1e|2622
 #13|@Bot1nokk|2620
 #14|@SF_Bot1nok|2587

@@ -1,6 +1,6 @@
 Rank|Bot|Rating
 ---|---|---
-#1|@MEGA-NOOB-BOT|2298
+#1|@MEGA-NOOB-BOT|2302
 #2|@RaspFish|2221
 #3|@McDonalds1955|2190
 #4|@DarkOnBot|2171

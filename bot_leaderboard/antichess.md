@@ -10,8 +10,8 @@ Rank|Bot|Rating
 #8|@colinbot|2552
 #9|@MEGA-NOOB-BOT|2523
 #10|@chess_set_manager|2454
-#11|@NilatacBot|2271
-#12|@anti-bot|2266
+#11|@anti-bot|2298
+#12|@NilatacBot|2271
 #13|@JongsungKim|2224
 #14|@OpeningsBot|2101
 #15|@Martuni|2082

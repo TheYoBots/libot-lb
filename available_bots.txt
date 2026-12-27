@@ -1412,6 +1412,7 @@ evernow
 evevtuber
 evg3n413429
 evilfreak
+evilmittensbot
 evilsmooch
 evolve_bot
 ew-bot
@@ -1728,6 +1729,7 @@ grindle_x_bot1
 grogros_zero
 groot123456
 groshboss
+groundfish
 groundshaker
 grozadvijkov
 gryndor
@@ -2581,6 +2583,7 @@ mastacticateoriabot
 master_chess1234
 masterb_o_t
 masterbulletarin
+masterlegnad1111
 mastermind_balu
 masternoob1600
 masterofatomic
@@ -2693,6 +2696,7 @@ minipositionalai
 minmaxvalgen
 minopponentmoves
 minula_paranvithana
+mirnavbot
 mirrormaze-xdk
 misere-fish
 miss_snowiee
@@ -3581,6 +3585,7 @@ seeal
 seechessbot
 seedchess
 seer-dev
+seirawan-system-bot
 seitogakatsu
 selflearn
 selflearnbot
@@ -4650,8 +4655,8 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-masterlegnad1111
-seirawan-system-bot
-mirnavbot
-evilmittensbot
-groundfish
+fluffy_kitsune
+scaredfish
+bleedtheking
+vap0rz
+pypassant

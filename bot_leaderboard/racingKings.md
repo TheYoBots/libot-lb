@@ -4,10 +4,9 @@ Rank|Bot|Rating
 #2|@FairyTailRegimeBot|2216
 #3|@MrCoachBot|2216
 #4|@yumei_1|2214
-#5|@DarkOnBot|2211
-#6|@McDonalds1955|2211
-#7|@RaspFish|2200
-#8|@MDBOT|2198
-#9|@colinbot|2170
-#10|@chess_set_manager|1986
-#11|@OpeningsBot|1612
+#5|@McDonalds1955|2211
+#6|@RaspFish|2200
+#7|@MDBOT|2198
+#8|@colinbot|2170
+#9|@chess_set_manager|1986
+#10|@OpeningsBot|1612
