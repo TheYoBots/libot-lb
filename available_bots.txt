@@ -457,6 +457,7 @@ blauer-rausch
 blazikenbot2000
 blazingsunbot
 blazum
+bleedtheking
 blindpewce
 blitzsagebot
 blitzz_bot
@@ -1531,6 +1532,7 @@ flounderbot
 flower-queen
 flowerlilac
 fluffballcuddly
+fluffy_kitsune
 flybrainchess
 flychess313
 flying-dutchman-bot
@@ -3277,6 +3279,7 @@ pvice
 pvnode
 pychessbot
 pyglin
+pypassant
 pyromantal
 pythasaurus
 pzbot
@@ -3568,6 +3571,7 @@ sbnovella
 sc0pe-ma3str0
 scalaqueen
 scalperbot_001
+scaredfish
 schach-knecht
 schachprog
 schnecken_bot
@@ -4345,6 +4349,7 @@ vanguardfr
 vanguardopen
 vanibot
 vanilla_v2
+vap0rz
 variablelco
 variantbookstest
 variantebot
@@ -4655,8 +4660,7 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-fluffy_kitsune
-scaredfish
-bleedtheking
-vap0rz
-pypassant
+stormefish
+quantum-bot
+stockfish-lite
+mia404
