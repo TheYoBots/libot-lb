@@ -2666,6 +2666,7 @@ mertovic119
 messchessengine
 metangula
 metasoft
+mia404
 micahmoore
 miccoengine
 michaamateurbot
@@ -3291,6 +3292,7 @@ qchessv2
 qioui
 quackstrike
 quanticade
+quantum-bot
 quantumknightv1
 quantumknightv2
 quartzthechessbot
@@ -3845,6 +3847,7 @@ stockdory
 stockfail
 stockfisch16
 stockfish-14-chess
+stockfish-lite
 stockfish-medium
 stockfish-nnue
 stockfish10chess
@@ -3900,6 +3903,7 @@ stonks_fish
 stoqfish
 storm_shadow2012
 stormbot
+stormefish
 stormphraxengine
 storng766555
 straightbot
@@ -4660,7 +4664,9 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-stormefish
-quantum-bot
-stockfish-lite
-mia404
+agilebot
+mcpotatobot
+bot_sword_devil
+axiom-engine
+gambit2560
+sharkfishinfo

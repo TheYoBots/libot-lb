@@ -15,10 +15,10 @@ Rank|Bot|Rating
 #13|@PepsiForAll|2702
 #14|@GilgameshTheBot|2697
 #15|@Fairy_Belzedar|2683
-#16|@tbhOnBot|2675
-#17|@ResoluteBot|2668
-#18|@icbmsaregoated2|2664
-#19|@CheckmateX1|2661
+#16|@CheckmateX1|2678
+#17|@tbhOnBot|2675
+#18|@ResoluteBot|2668
+#19|@icbmsaregoated2|2664
 #20|@ibep|2633
 #21|@SkyBlaster|2614
 #22|@Xerus_1|2611
@@ -37,7 +37,7 @@ Rank|Bot|Rating
 #35|@abhisun_bot|2444
 #36|@Kingzbot|2440
 #37|@pistol-play|2437
-#38|@RaspFish|2433
+#38|@RaspFish|2436
 #39|@bot1e|2422
 #40|@Bot1nokk|2422
 #41|@SF_Bot1nok|2408
@@ -81,10 +81,10 @@ Rank|Bot|Rating
 #79|@CherryFish_Bot|2236
 #80|@ElPeonElectrico|2228
 #81|@Coolman2021|2219
-#82|@McDonalds1955|2209
+#82|@McDonalds1955|2211
 #83|@BattleBornThe4th|2204
 #84|@xiang-qi|2203
-#85|@colinbot|2201
+#85|@colinbot|2200
 #86|@Magicianrobot|2200
 #87|@MyNameIsWhatLOL|2200
 #88|@Zer0_Tw0|2200
@@ -96,7 +96,7 @@ Rank|Bot|Rating
 #94|@SCP079|2156
 #95|@BSTAF|2154
 #96|@TheMatrix2025|2142
-#97|@Autodidaxis|2138
+#97|@Autodidaxis|2136
 #98|@CloudBot_v2|2131
 #99|@HIWIN1234|2123
 #100|@varient-chess-bot1|2120
@@ -156,7 +156,7 @@ Rank|Bot|Rating
 #154|@Dong_Xiao_Yuan|1829
 #155|@Alehkine_cat|1828
 #156|@SugarAndSpice|1828
-#157|@OpeningsBot|1827
+#157|@OpeningsBot|1813
 #158|@HumanBOT_lv1929|1808
 #159|@rayking311|1808
 #160|@RobotTigerSlav|1805
@@ -183,9 +183,9 @@ Rank|Bot|Rating
 #181|@B0T5_RU13|1683
 #182|@FASTCHESSBOT|1666
 #183|@SipsonsamsonBOT|1665
-#184|@MistakeBOT|1655
-#185|@Lancelbot|1651
-#186|@JongsungKim|1649
+#184|@JongsungKim|1660
+#185|@MistakeBOT|1655
+#186|@Lancelbot|1651
 #187|@SAISRANKARTHIK_7|1643
 #188|@Stockfish_bot2|1641
 #189|@Isaacwb_BOT|1640

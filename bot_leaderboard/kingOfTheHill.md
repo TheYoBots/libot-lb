@@ -7,9 +7,9 @@ Rank|Bot|Rating
 #5|@MrCoachBot|2083
 #6|@MDBOT|2078
 #7|@colinbot|1960
-#8|@chess_set_manager|1911
+#8|@chess_set_manager|1909
 #9|@OpeningsBot|1866
-#10|@JongsungKim|1642
+#10|@JongsungKim|1635
 #11|@puisne|1586
 #12|@DavidsGuterBot|1221
 #13|@pawnrobot|1113

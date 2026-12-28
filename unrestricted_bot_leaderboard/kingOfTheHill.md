@@ -115,7 +115,7 @@ Rank|Bot|Rating
 #113|@azdad|1936
 #114|@varient-chess-bot1|1936
 #115|@HyperLitikBOT|1930
-#116|@chess_set_manager|1911
+#116|@chess_set_manager|1909
 #117|@DrSmartBugs|1904
 #118|@StockfishLowDepth|1902
 #119|@QiOui|1896
@@ -167,7 +167,7 @@ Rank|Bot|Rating
 #165|@malpamat|1685
 #166|@Martuni|1667
 #167|@SCP079|1660
-#168|@JongsungKim|1642
+#168|@JongsungKim|1635
 #169|@BattleBornThe2nd|1627
 #170|@chessemkabot|1625
 #171|@CoderDen732|1621

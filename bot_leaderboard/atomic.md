@@ -3,14 +3,14 @@ Rank|Bot|Rating
 #1|@yumei_1|2546
 #2|@MEGA-NOOB-BOT|2342
 #3|@chessbot2880|2341
-#4|@Belzedarian|2277
+#4|@Belzedarian|2269
 #5|@MDBOT|2255
 #6|@McDonalds1955|2235
 #7|@MrCoachBot|2222
 #8|@ToromBot|2217
 #9|@FairyTailRegimeBot|2199
 #10|@RaspFish|2154
-#11|@colinbot|2108
+#11|@colinbot|2111
 #12|@chess_set_manager|1948
 #13|@OpeningsBot|1621
 #14|@Martuni|1597

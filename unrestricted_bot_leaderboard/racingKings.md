@@ -33,10 +33,10 @@ Rank|Bot|Rating
 #31|@Bobby_Fischer_BOT|2430
 #32|@HIWIN1234|2428
 #33|@NienishiEngine|2428
-#34|@CheckmateX1|2424
-#35|@LoseisnotAvailablehe|2424
-#36|@KizVariant|2410
-#37|@varient-chess-bot1|2407
+#34|@varient-chess-bot1|2427
+#35|@CheckmateX1|2424
+#36|@LoseisnotAvailablehe|2424
+#37|@KizVariant|2410
 #38|@VariantsTop|2405
 #39|@The-Fastest-Bot|2402
 #40|@lightspeed_bot|2396
