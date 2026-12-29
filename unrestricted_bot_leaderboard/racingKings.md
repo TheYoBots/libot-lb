@@ -125,7 +125,7 @@ Rank|Bot|Rating
 #123|@Crepusculum|2036
 #124|@EstmileBot|2018
 #125|@OSaurus|2001
-#126|@chess_set_manager|1987
+#126|@chess_set_manager|1984
 #127|@Less_of_a_threat|1979
 #128|@BGSBot|1969
 #129|@Yemmi-Yemmi|1964

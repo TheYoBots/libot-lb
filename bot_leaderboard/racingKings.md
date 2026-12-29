@@ -9,5 +9,5 @@ Rank|Bot|Rating
 #7|@RaspFish|2200
 #8|@Lili-ai|2194
 #9|@colinbot|2170
-#10|@chess_set_manager|1987
+#10|@chess_set_manager|1984
 #11|@OpeningsBot|1623

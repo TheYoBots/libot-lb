@@ -4,13 +4,12 @@ Rank|Bot|Rating
 #2|@RaspFish|2436
 #3|@Lili-ai|2353
 #4|@MEGA-NOOB-BOT|2335
-#5|@MDBOT|2323
+#5|@MDBOT|2324
 #6|@McDonalds1955|2218
 #7|@colinbot|2196
 #8|@Autodidaxis|2152
-#9|@chess_set_manager|1993
+#9|@chess_set_manager|1991
 #10|@FairyTailRegimeBot|1986
 #11|@MrCoachBot|1946
 #12|@OpeningsBot|1813
 #13|@JongsungKim|1660
-#14|@BubbleBot2|1318

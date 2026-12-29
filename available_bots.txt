@@ -199,6 +199,7 @@ antonbot
 anutterlykarbot
 anytimemode
 aoi-flow
+ap_engine
 apbp
 apexbot
 apexchess-bot
@@ -267,6 +268,7 @@ askaig
 aspirebot
 aspyfish
 assasino_legend
+astenehbot
 asterix_20k20
 astra-engine
 atari-video-chess
@@ -676,6 +678,7 @@ britbot
 briton
 bromiumai
 brosubot
+brotula
 brs-nano
 bruceleela
 brutestrength
@@ -879,6 +882,7 @@ chesschildren
 chesschipbot
 chesscorpus-org
 chesscraftbot
+chessdirbek
 chessdotcpp
 chessebot
 chesseftal
@@ -1809,6 +1813,7 @@ helena-engine
 hellochess27
 hellraiser99
 heman36541234578
+hemorook
 henryln
 herathherath
 hermaronline
@@ -2335,6 +2340,7 @@ leelachesszerotesla
 leelaclubplayer
 leelafighting
 leelafish1
+leelafullsend
 leelagpu
 leelaguess
 leelahatena
@@ -2395,6 +2401,7 @@ lepbot
 lermerbot
 less_of_a_threat
 less_than_one
+leviathanbot
 leviathanengine
 levymaia
 liboto
@@ -2437,6 +2444,7 @@ lizzardbot
 lk-stockfish
 llianc_bot
 llmate
+lloydengine
 lndlgo
 lobsterbot
 lochinbot
@@ -2555,6 +2563,7 @@ maiatrap
 main_line
 majaitobot
 major-maxy
+makaluengine
 makechessbetter
 mako_engine
 maksimvolkov25
@@ -4207,6 +4216,7 @@ tomasdfgh
 tombot1234
 tomewyrm
 tomlesspit
+tomokonn
 tongtongtongsahur
 tonyengine
 too_ez4me
@@ -4670,13 +4680,8 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-tomokonn
-leelafullsend
-brotula
-chessdirbek
-ap_engine
-hemorook
-lloydengine
-astenehbot
-leviathanbot
-makaluengine
+kernelnova
+slon-sbpl
+cakrawala_x
+fay3z7778_bot
+algoritibot

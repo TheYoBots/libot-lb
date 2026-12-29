@@ -64,7 +64,7 @@ Rank|Bot|Rating
 #62|@EmptikBot|2332
 #63|@calico1|2331
 #64|@lord-bot|2329
-#65|@MDBOT|2323
+#65|@MDBOT|2324
 #66|@DarkOnBot|2320
 #67|@catalanbotI|2307
 #68|@SuperGame5|2307
@@ -119,8 +119,8 @@ Rank|Bot|Rating
 #117|@SleepyCPU|2017
 #118|@Lucy_AI|2012
 #119|@djxjdjzzc_BOT|2000
-#120|@chess_set_manager|1993
-#121|@rachl1|1993
+#120|@rachl1|1993
+#121|@chess_set_manager|1991
 #122|@Bullet_bot_0526|1987
 #123|@FairyTailRegimeBot|1986
 #124|@Magnus-BOT|1986
