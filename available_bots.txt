@@ -44,6 +44,7 @@ agamed2007
 agentc313
 aggressivestockfish
 aggrobot
+agilebot
 agnay_202524
 ahavaisbotting
 ahmedzhanov
@@ -300,6 +301,7 @@ averybigmistake
 awesome32
 awesome_stockfish
 ax2xb2
+axiom-engine
 axiom_bot
 axwchessbot
 ayodia
@@ -565,6 +567,7 @@ bot_of_jotim431
 bot_prueba_xd
 bot_stockfish13
 bot_swana
+bot_sword_devil
 bot_talbr
 bot_tark
 bot_test333
@@ -1596,6 +1599,7 @@ galaxy_guardian
 gam3play3r
 gam3play3r-bot
 gambit-bot
+gambit2560
 gambitdreamer
 gambitengine
 gambitonlybot
@@ -2634,6 +2638,7 @@ mchess-engine
 mchesspro_8_uci
 mckapran78
 mcpeasearch
+mcpotatobot
 mcufish
 mcvoid-bot
 mcyborg
@@ -3640,6 +3645,7 @@ shardbot
 shark-engine
 sharkbot
 sharkbotfish
+sharkfishinfo
 sharpdubot
 sharprustic
 sharpsundae
@@ -4664,9 +4670,13 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-agilebot
-mcpotatobot
-bot_sword_devil
-axiom-engine
-gambit2560
-sharkfishinfo
+tomokonn
+leelafullsend
+brotula
+chessdirbek
+ap_engine
+hemorook
+lloydengine
+astenehbot
+leviathanbot
+makaluengine
