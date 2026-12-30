@@ -1,6 +1,7 @@
 a-elo
 a1928371870982730982
 a5a7-chess-bot
+aaa_bot
 aaronsengine
 aaronsenginenew
 aathena101
@@ -746,6 +747,7 @@ camel_bot
 canary_colinbot
 cannotcheckmateme
 canopychess
+canttouchmyelo
 capabot
 capitolbot
 caprastar
@@ -3561,6 +3563,7 @@ samuraix_v1
 samuraix_v2
 samwchess2022
 sanayiyeverinbeni
+sandalbot
 sander-salamander
 sandybot
 sanjana_kambala-bot
@@ -3790,6 +3793,7 @@ sooraj_kumar_p_s
 soreloserbot
 sorenxmental
 soulgar
+soulzero
 southbot
 sovereign_bot
 sovereignking
@@ -4274,6 +4278,7 @@ trumpfor2o2o
 trusia12345678
 try2defeatme
 try_to_beat_me_kid
+tsundre
 tt-challenge
 ttbot
 ttc-bot_2
@@ -4685,8 +4690,7 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-sandalbot
-soulzero
-canttouchmyelo
-aaa_bot
-tsundre
+pufferfishb
+acuti
+morumori
+therunnerb0t

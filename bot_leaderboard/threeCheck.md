@@ -2,10 +2,10 @@ Rank|Bot|Rating
 ---|---|---
 #1|@yumei_1|2505
 #2|@MEGA-NOOB-BOT|2245
-#3|@MDBOT|2232
+#3|@MDBOT|2237
 #4|@McDonalds1955|2220
 #5|@FairyTailRegimeBot|2210
-#6|@colinbot|2175
+#6|@colinbot|2169
 #7|@RaspFish|2168
 #8|@chess_set_manager|2145
 #9|@Lili-ai|2137

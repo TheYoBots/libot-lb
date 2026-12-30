@@ -4,7 +4,7 @@ Rank|Bot|Rating
 #2|@RaspFish|2221
 #3|@McDonalds1955|2193
 #4|@FairyTailRegimeBot|2124
-#5|@MrCoachBot|2089
+#5|@MrCoachBot|2097
 #6|@MDBOT|2070
 #7|@colinbot|1952
 #8|@chess_set_manager|1909

@@ -3,13 +3,13 @@ Rank|Bot|Rating
 #1|@yumei_1|2590
 #2|@RaspFish|2446
 #3|@Lili-ai|2335
-#4|@MDBOT|2330
+#4|@MDBOT|2335
 #5|@MEGA-NOOB-BOT|2328
 #6|@McDonalds1955|2221
-#7|@colinbot|2191
+#7|@colinbot|2187
 #8|@Autodidaxis|2152
-#9|@chess_set_manager|1990
-#10|@FairyTailRegimeBot|1988
+#9|@FairyTailRegimeBot|1988
+#10|@chess_set_manager|1987
 #11|@MrCoachBot|1948
 #12|@OpeningsBot|1835
 #13|@JongsungKim|1636

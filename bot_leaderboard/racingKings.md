@@ -3,10 +3,10 @@ Rank|Bot|Rating
 #1|@MEGA-NOOB-BOT|2233
 #2|@FairyTailRegimeBot|2219
 #3|@yumei_1|2218
-#4|@MrCoachBot|2215
+#4|@MrCoachBot|2213
 #5|@McDonalds1955|2210
-#6|@MDBOT|2204
+#6|@MDBOT|2201
 #7|@Lili-ai|2194
-#8|@colinbot|2170
-#9|@chess_set_manager|1984
+#8|@colinbot|2171
+#9|@chess_set_manager|1988
 #10|@OpeningsBot|1614

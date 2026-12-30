@@ -8,7 +8,7 @@ Rank|Bot|Rating
 #6|@chess_set_manager|2225
 #7|@FairyTailRegimeBot|2091
 #8|@MEGA-NOOB-BOT|2074
-#9|@MrCoachBot|2061
+#9|@MrCoachBot|2059
 #10|@OpeningsBot|1956
 #11|@To299d|1831
 #12|@JongsungKim|1660
