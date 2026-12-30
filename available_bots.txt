@@ -96,6 +96,7 @@ alexnajax_v2
 alexvis
 alexz55
 alfabot
+algoritibot
 aliabdelaalchess
 alice-cesarina
 aliceshiro
@@ -731,6 +732,7 @@ caissa-x
 caissa_board_test
 caissachessengine
 caissaix
+cakrawala_x
 calcili
 calciumbot
 calciumengine
@@ -1469,6 +1471,7 @@ fatihbot
 fatihmertbot
 fatmoon
 fattorini-bot
+fay3z7778_bot
 fayefish
 fbot
 fchess-bot
@@ -2154,6 +2157,7 @@ kepler_bot
 kerchbot
 keremcura15r
 kern-0
+kernelnova
 kestrelchess
 kestrelengine
 kestrelenginebot
@@ -3738,6 +3742,7 @@ slice-bot
 slimebathtub
 slimiestsquid
 slipperiestseal
+slon-sbpl
 slothcomputer
 slothengine
 slow-and-stupid
@@ -4680,8 +4685,8 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-kernelnova
-slon-sbpl
-cakrawala_x
-fay3z7778_bot
-algoritibot
+sandalbot
+soulzero
+canttouchmyelo
+aaa_bot
+tsundre
