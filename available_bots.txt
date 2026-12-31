@@ -26,6 +26,7 @@ accountbot
 achessboarduino
 aconcaguabot
 actual_magnus
+acuti
 adamantbot_v1
 adathefury
 adeon-bot
@@ -2758,6 +2759,7 @@ moooose
 moorwen
 morabandbot
 morphbot
+morumori
 mostactive
 mostlyhuman1900
 moteur441
@@ -3285,6 +3287,7 @@ pseudonoixe
 psion-chess
 psychedelicatomic
 ptit-biscuit
+pufferfishb
 puffinbot
 puisne
 pulsepatzer
@@ -4160,6 +4163,7 @@ thepepsiisgoingcrazy
 thepinecone1
 thequantumfish
 thera_engine
+therunnerb0t
 theshadowengine
 thesilentthundergod
 thesophomore1902
@@ -4690,7 +4694,13 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-pufferfishb
-acuti
-morumori
-therunnerb0t
+minihuman
+matetieu_bot
+bloodybot
+lambdaloopers_bot
+adi_chess_engine
+firebrand1-0
+sisyphosbot
+lumenengine
+babyshark_bot
+bb_iceland_bot
