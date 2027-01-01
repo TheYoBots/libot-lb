@@ -11,7 +11,7 @@ Rank|Bot|Rating
 #9|@anti-bot|2310
 #10|@NilatacBot|2239
 #11|@JongsungKim|2213
-#12|@OpeningsBot|2096
-#13|@CatNail|2029
+#12|@OpeningsBot|2093
+#13|@CatNail|2027
 #14|@Bottios|1976
 #15|@pawnrobot|1623

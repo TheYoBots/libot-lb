@@ -51,7 +51,7 @@ Rank|Bot|Rating
 #49|@MEGA-NOOB-BOT|2257
 #50|@YoBot_v2|2257
 #51|@ToromBot|2250
-#52|@McDonalds1955|2232
+#52|@McDonalds1955|2238
 #53|@OlympusCz|2231
 #54|@FairyTailRegimeBot|2222
 #55|@MDBOT|2219
@@ -142,7 +142,7 @@ Rank|Bot|Rating
 #140|@B0T5_RU13|1841
 #141|@Pineapple-Friendly|1837
 #142|@ThEvArIaNtSnOrMaLbOt|1835
-#143|@Subject_Ayanokoji|1830
+#143|@Subject_Ayanokoji|1831
 #144|@CloudBotZero|1818
 #145|@TeamChelsie|1818
 #146|@Storm_Shadow2012|1817
@@ -151,8 +151,8 @@ Rank|Bot|Rating
 #149|@Martuni|1801
 #150|@JemBok|1795
 #151|@pussaW|1785
-#152|@Tacticall_Bot|1779
-#153|@JongsungKim|1778
+#152|@JongsungKim|1779
+#153|@Tacticall_Bot|1779
 #154|@clementyne1|1749
 #155|@XXXTryandTryXXX|1747
 #156|@CBNguyen_Bot|1741
@@ -222,8 +222,8 @@ Rank|Bot|Rating
 #220|@HiddeNL|1385
 #221|@apraz|1383
 #222|@puisne|1374
-#223|@hashcake1|1347
-#224|@AllieTheChessBot|1342
+#223|@AllieTheChessBot|1360
+#224|@hashcake1|1347
 #225|@BubbleBot2|1334
 #226|@Groot123456|1329
 #227|@TTC-BOT_2|1322

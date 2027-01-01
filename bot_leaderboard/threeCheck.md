@@ -2,7 +2,7 @@ Rank|Bot|Rating
 ---|---|---
 #1|@yumei_1|2508
 #2|@MEGA-NOOB-BOT|2257
-#3|@McDonalds1955|2232
+#3|@McDonalds1955|2238
 #4|@FairyTailRegimeBot|2222
 #5|@MDBOT|2219
 #6|@RaspFish|2170
@@ -10,11 +10,11 @@ Rank|Bot|Rating
 #8|@chess_set_manager|2150
 #9|@Lili-ai|2137
 #10|@OpeningsBot|1870
-#11|@Subject_Ayanokoji|1830
+#11|@Subject_Ayanokoji|1831
 #12|@Martuni|1801
-#13|@JongsungKim|1778
+#13|@JongsungKim|1779
 #14|@Bottios|1433
-#15|@AllieTheChessBot|1342
+#15|@AllieTheChessBot|1360
 #16|@BubbleBot2|1334
 #17|@Groot123456|1329
 #18|@DavidsGuterBot|1207

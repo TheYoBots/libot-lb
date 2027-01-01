@@ -5,10 +5,9 @@ Rank|Bot|Rating
 #3|@FairyTailRegimeBot|2142
 #4|@MrCoachBot|2089
 #5|@MDBOT|2046
-#6|@colinbot|1952
-#7|@chess_set_manager|1921
-#8|@OpeningsBot|1866
-#9|@JongsungKim|1623
-#10|@AllieTheChessBot|1305
-#11|@DavidsGuterBot|1208
-#12|@pawnrobot|1128
+#6|@chess_set_manager|1921
+#7|@OpeningsBot|1866
+#8|@JongsungKim|1623
+#9|@AllieTheChessBot|1298
+#10|@DavidsGuterBot|1208
+#11|@pawnrobot|1128

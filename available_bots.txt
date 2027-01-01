@@ -687,6 +687,7 @@ bromiumai
 brosubot
 brotula
 brs-nano
+brs-pro
 bruceleela
 brutestrength
 bryan_12345
@@ -782,6 +783,7 @@ cbnguyen_bot
 cbonckord
 cbot801
 cc35bot
+cce_v2
 cci-0
 cci-2
 cci-3
@@ -1003,6 +1005,7 @@ cloudfish
 cloudfunction
 cloudia-chess
 cloudnetbot
+clown1331bot
 clrsrc_lc0
 clubajedrezchileno
 clubinfosc21
@@ -1670,6 +1673,7 @@ gilk260
 gilliamwongbot
 giphy_logo
 giuliaai
+gjingolf
 gk1969-2005bot
 gkr_b0t
 gladius_bot
@@ -2437,6 +2441,7 @@ liligirlplay
 lilitbot
 limbobot
 linenetbot
+lingyunchess
 linklake1532
 linuxguru_bot0
 lioct
@@ -3172,6 +3177,7 @@ picosargon
 pideciomerusta
 piebot
 pierreai
+pifishbob
 pifishzero
 pigeonengine
 piglet_engine
@@ -4045,6 +4051,7 @@ ta_alexopoulakia
 tacticalbot
 tacticall_bot
 tacticoferoz
+tactix-bot
 tadbot
 takticproches
 takticprochess
@@ -4675,6 +4682,7 @@ zermixalot
 zero-dot
 zero3-now
 zeroesandones
+zeroplychess
 zerowinx
 zeusbot
 zeusbot_v1
@@ -4704,11 +4712,7 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-cce_v2
-gjingolf
-pifishbob
-clown1331bot
-tactix-bot
-lingyunchess
-zeroplychess
-brs-pro
+brillo-bot
+claude_opus_5dot6
+a_r_k_i_s
+greatflash

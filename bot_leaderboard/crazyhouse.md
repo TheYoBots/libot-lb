@@ -13,3 +13,4 @@ Rank|Bot|Rating
 #11|@MrCoachBot|1940
 #12|@OpeningsBot|1835
 #13|@JongsungKim|1637
+#14|@BubbleBot2|1318

@@ -223,8 +223,8 @@ Rank|Bot|Rating
 #221|@hashcake1|1318
 #222|@THEANDROIDBOT|1317
 #223|@Challengeme2anything|1307
-#224|@AllieTheChessBot|1305
-#225|@BubbleBot2|1303
+#224|@BubbleBot2|1303
+#225|@AllieTheChessBot|1298
 #226|@reaper1bot|1298
 #227|@Hand_coded_ai_90565|1292
 #228|@NoTallkOnlyGames|1291

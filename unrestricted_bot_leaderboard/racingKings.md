@@ -98,8 +98,8 @@ Rank|Bot|Rating
 #96|@RaspFish|2200
 #97|@Trainspotter|2200
 #98|@SuperGame5|2196
-#99|@RacingKingsBot_1|2195
-#100|@CheckmateV2|2194
+#99|@CheckmateV2|2195
+#100|@RacingKingsBot_1|2195
 #101|@Lili-ai|2194
 #102|@Hyper-Stockfish|2189
 #103|@Johnsun|2181

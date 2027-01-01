@@ -6,7 +6,8 @@ Rank|Bot|Rating
 #4|@MrCoachBot|2212
 #5|@McDonalds1955|2210
 #6|@MDBOT|2203
-#7|@Lili-ai|2194
-#8|@colinbot|2172
-#9|@chess_set_manager|1984
-#10|@OpeningsBot|1614
+#7|@RaspFish|2200
+#8|@Lili-ai|2194
+#9|@colinbot|2172
+#10|@chess_set_manager|1984
+#11|@OpeningsBot|1614
