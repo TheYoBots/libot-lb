@@ -30,6 +30,7 @@ acuti
 adamantbot_v1
 adathefury
 adeon-bot
+adi_chess_engine
 admete_bot
 admin-bot
 admonitor
@@ -330,6 +331,7 @@ baby-bot
 baby_eubos
 babyelephantbot
 babyleela
+babyshark_bot
 babyultimate
 baccara_bot
 badfishchess
@@ -359,6 +361,7 @@ battlebornthe4th
 battlebornthe5th
 battlebot
 batyarapro
+bb_iceland_bot
 bbao23-chess
 bbc_bot
 bbcpp
@@ -470,6 +473,7 @@ blitzsagebot
 blitzz_bot
 blobfish-bot
 bloody_bone
+bloodybot
 blowfishlite
 blue_bot_one
 blue_ice_bot
@@ -1503,6 +1507,7 @@ fire8n_unoffical
 fireball-64
 firebolt194
 firebot_pl
+firebrand1-0
 firedragonbot
 fireengine
 firefighter-the-b0t
@@ -2279,6 +2284,7 @@ laikachessbot
 laira_z
 lalis1
 lamanodetal
+lambdaloopers_bot
 lambergar
 lamprook
 lancelbot
@@ -2494,6 +2500,7 @@ luhut_robot
 lukebot
 lumac0
 lumac0ne
+lumenengine
 luminexbot
 lunabottest
 lunachessengine
@@ -2623,6 +2630,7 @@ mateai
 matecheckcapture
 matemakingmachine
 materialisoverrated
+matetieu_bot
 matewithrook_sf17dev
 matmoi
 matrioshka_brain
@@ -2712,6 +2720,7 @@ minibotapi
 minibruteforcebot
 minic-chess_engine
 minichessbot
+minihuman
 minimardi
 minimax_chessy_lol
 minimaxpro
@@ -3716,6 +3725,7 @@ sipsonsamsonbot
 sirius_bot
 siromnius
 sisyphosbeta0
+sisyphosbot
 sisyphus-engine
 sitrik_asit
 sixteen-sixty
@@ -4694,13 +4704,11 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-minihuman
-matetieu_bot
-bloodybot
-lambdaloopers_bot
-adi_chess_engine
-firebrand1-0
-sisyphosbot
-lumenengine
-babyshark_bot
-bb_iceland_bot
+cce_v2
+gjingolf
+pifishbob
+clown1331bot
+tactix-bot
+lingyunchess
+zeroplychess
+brs-pro
