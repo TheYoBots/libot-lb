@@ -1,6 +1,7 @@
 a-elo
 a1928371870982730982
 a5a7-chess-bot
+a_r_k_i_s
 aaa_bot
 aaronsengine
 aaronsenginenew
@@ -680,6 +681,7 @@ brettcomputer
 bright_vega
 brightbot
 brilliannt
+brillo-bot
 bristol_amogus
 britbot
 briton
@@ -983,6 +985,7 @@ classic_bot-v2
 classical-leela
 claude_bot
 claude_bot-1
+claude_opus_5dot6
 claudyengine
 clawde
 clementyne1
@@ -1740,6 +1743,7 @@ graphene-64
 gravitystorm
 gravy1
 great_bot_7
+greatflash
 greece_bot
 greek_trainingbot
 green_tea_ice_cream
@@ -4712,7 +4716,11 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-brillo-bot
-claude_opus_5dot6
-a_r_k_i_s
-greatflash
+mohamedsabrbot
+chesslionsbest_b0t
+alphazizobot
+loopchessbot
+stuchessengine
+capybara-by-sar
+onlytherules256
+zenorite
