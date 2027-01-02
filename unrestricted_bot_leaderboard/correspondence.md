@@ -66,9 +66,9 @@ Rank|Bot|Rating
 #64|@bekbot|2307
 #65|@Magnus-BOT|2304
 #66|@AVeryBigMistake|2301
-#67|@Coffee_House_Carl|2300
-#68|@Xmas_dragon|2300
-#69|@ChessLionsBest_B0T|2300
+#67|@ChessLionsBest_B0T|2300
+#68|@Coffee_House_Carl|2300
+#69|@Xmas_dragon|2300
 #70|@ben-bot|2298
 #71|@Ujwal1001|2297
 #72|@robiachess|2295

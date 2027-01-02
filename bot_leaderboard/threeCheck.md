@@ -12,9 +12,9 @@ Rank|Bot|Rating
 #10|@OpeningsBot|1870
 #11|@Subject_Ayanokoji|1831
 #12|@Martuni|1801
-#13|@JongsungKim|1788
+#13|@JongsungKim|1799
 #14|@Bottios|1433
-#15|@AllieTheChessBot|1360
+#15|@AllieTheChessBot|1370
 #16|@BubbleBot2|1343
 #17|@Groot123456|1329
 #18|@DavidsGuterBot|1207

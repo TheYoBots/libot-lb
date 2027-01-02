@@ -2,8 +2,8 @@ Rank|Bot|Rating
 ---|---|---
 #1|@MEGA-NOOB-BOT|2294
 #2|@McDonalds1955|2197
-#3|@FairyTailRegimeBot|2141
-#4|@MrCoachBot|2086
+#3|@FairyTailRegimeBot|2127
+#4|@MrCoachBot|2099
 #5|@MDBOT|2046
 #6|@chess_set_manager|1921
 #7|@OpeningsBot|1864

@@ -133,6 +133,7 @@ alphamovebot
 alphanolla
 alphaonebot
 alphazher0
+alphazizobot
 altair8000
 altair_engine
 alvin-chess-bot
@@ -761,6 +762,7 @@ capitolbot
 caprastar
 caps-bot
 capturebot
+capybara-by-sar
 capybara_chessbot
 carechess-bot
 carlsenbot
@@ -920,6 +922,7 @@ chessiverse_luc
 chessiverse_pawnza
 chessiverse_raak
 chessler-v4-nnue
+chesslionsbest_b0t
 chesslionsbestbot
 chessllmodel
 chessloser2021_bot
@@ -2481,6 +2484,7 @@ lolchessbot497
 lolchessbot69
 lolfish-1
 lolnogenerics
+loopchessbot
 lord-bot
 lord-chess-bot
 lordntr
@@ -2761,6 +2765,7 @@ mochi-fat
 mochi-smol
 mochi_bot
 mockba_cbepxcekpetho
+mohamedsabrbot
 mokbot
 moment-that-inspires
 mon_robot
@@ -3057,6 +3062,7 @@ oneversusmany
 onezenpanda
 onionbot
 onlinechessbot
+onlytherules256
 oo7_bot
 ooferoofoof_is
 openbeat
@@ -3969,6 +3975,7 @@ strongestuncertainty
 stronggoliath
 strongmagnuscarlsen
 strudlbot
+stuchessengine
 studyloversz-bot
 stupidchess_random
 stupidchess_sprinter
@@ -4679,6 +4686,7 @@ zeekat
 zehnter
 zenithfrost
 zeno-bot
+zenorite
 zeputikkubot
 zer0_tw0
 zerbinetto
@@ -4716,11 +4724,16 @@ zulu_bot2
 zunder_22
 zx-chess
 zzzzzzzzsleep
-mohamedsabrbot
-chesslionsbest_b0t
-alphazizobot
-loopchessbot
-stuchessengine
-capybara-by-sar
-onlytherules256
-zenorite
+freakshiftconluna
+atlasknightbot27
+coachchesscoda
+bot_schuh
+chatplayschess247
+checkmatrixqr
+rp2350-elo
+jdva-ci
+sinopiabot
+storchbot
+sunsnake-teensy
+a4mat
+kyrod-bot

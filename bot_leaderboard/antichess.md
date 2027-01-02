@@ -9,9 +9,9 @@ Rank|Bot|Rating
 #7|@MEGA-NOOB-BOT|2497
 #8|@chess_set_manager|2477
 #9|@anti-bot|2310
-#10|@NilatacBot|2246
+#10|@NilatacBot|2232
 #11|@JongsungKim|2216
 #12|@OpeningsBot|2092
-#13|@CatNail|2019
+#13|@CatNail|2045
 #14|@Bottios|1974
 #15|@pawnrobot|1623

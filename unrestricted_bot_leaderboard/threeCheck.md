@@ -149,8 +149,8 @@ Rank|Bot|Rating
 #147|@Chesz_Art|1815
 #148|@ElFinsBoT|1808
 #149|@Martuni|1801
-#150|@JemBok|1795
-#151|@JongsungKim|1788
+#150|@JongsungKim|1799
+#151|@JemBok|1795
 #152|@pussaW|1785
 #153|@Tacticall_Bot|1779
 #154|@clementyne1|1749
@@ -222,7 +222,7 @@ Rank|Bot|Rating
 #220|@HiddeNL|1385
 #221|@apraz|1383
 #222|@puisne|1374
-#223|@AllieTheChessBot|1360
+#223|@AllieTheChessBot|1370
 #224|@hashcake1|1347
 #225|@BubbleBot2|1343
 #226|@Groot123456|1329
